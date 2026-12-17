@@ -1,0 +1,100 @@
+[
+  {
+    "channel": "singapore",
+    "enabled": true,
+    "source": "CNA Asia",
+    "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6511",
+    "verified": "direct 2026-12-16"
+  },
+  {
+    "channel": "business",
+    "enabled": true,
+    "source": "CNA Business",
+    "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936",
+    "verified": "direct 2026-12-16"
+  },
+  {
+    "channel": "singapore",
+    "enabled": true,
+    "source": "Mothership",
+    "url": "https://mothership.sg/feed/",
+    "verified": "direct 2026-12-16, tolerant parser"
+  },
+  {
+    "channel": "world",
+    "enabled": true,
+    "source": "Al Jazeera",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "verified": "direct 2026-12-16, filter by category"
+  },
+  {
+    "channel": "cricket",
+    "enabled": true,
+    "source": "ESPNcricinfo",
+    "url": "https://www.cricinfo.com/rss/content/story/feeds/0.xml",
+    "verified": "direct 2026-12-16"
+  },
+  {
+    "channel": "war",
+    "enabled": true,
+    "source": "Breaking Defense",
+    "url": "https://breakingdefense.com/feed/",
+    "verified": "direct 2026-12-16"
+  },
+  {
+    "channel": "tech",
+    "enabled": true,
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/feed/",
+    "verified": "direct 2026-12-16"
+  },
+  {
+    "channel": "football",
+    "enabled": false,
+    "source": "BBC Football",
+    "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "verified": "checker Oct-Dec 2026; terms conflict, enable after review"
+  },
+  {
+    "channel": "cricket",
+    "enabled": false,
+    "source": "BBC Cricket",
+    "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+    "verified": "checker Oct-Dec 2026; terms conflict, enable after review"
+  },
+  {
+    "channel": "politics",
+    "enabled": false,
+    "source": "BBC Politics",
+    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+    "verified": "checker Oct-Dec 2026; terms conflict, enable after review"
+  },
+  {
+    "channel": "football",
+    "enabled": false,
+    "source": "Guardian Football",
+    "url": "https://www.theguardian.com/football/rss",
+    "verified": "checker Oct-Dec 2026; personal/non-commercial terms, do not enable commercially without permission"
+  },
+  {
+    "channel": "politics",
+    "enabled": false,
+    "source": "Guardian Politics",
+    "url": "https://www.theguardian.com/politics/rss",
+    "verified": "checker Oct-Dec 2026; personal/non-commercial terms"
+  },
+  {
+    "channel": "football",
+    "enabled": false,
+    "source": "ESPN Soccer",
+    "url": "https://www.espn.com/espn/rss/soccer/news",
+    "verified": "checker Oct-Dec 2026; ESPN/Disney restrictive terms"
+  },
+  {
+    "channel": "politics",
+    "enabled": false,
+    "source": "Politico",
+    "url": "https://rss.politico.com/politics-news.xml",
+    "verified": "checker Oct-Dec 2026; review terms first"
+  }
+]
