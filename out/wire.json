@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T03:41:03.100892+00:00",
+  "generated": "2026-12-17T03:41:46.409219+00:00",
   "publisher": "CTT Wire (SimoesCTT)",
   "channels": [
     "football",
@@ -586,16 +586,16 @@
       "published": "Thu, 17 Dec 2026 02:47:05 +0800"
     },
     {
-      "id": "2071cddb4b40283b",
+      "id": "23c76f92edaebf28",
       "channel": "world",
-      "headline_draft": "BBC to be funded by all UK households under reduced TV licence fee",
-      "summary_draft": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
+      "headline_draft": "Venezuelan shot by ICE sentenced to time served, faces deportation",
+      "summary_draft": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
       "needs_rewrite": true,
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
+      "source_url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
       "image_url": null,
       "image_credit": null,
-      "published": "Thu, 17 Dec 2026 03:20:44 +0000"
+      "published": "Thu, 17 Dec 2026 02:50:50 +0000"
     },
     {
       "id": "ad-house-everything-bundle-40",
@@ -607,18 +607,6 @@
       "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
       "dismissible": true,
       "never_full_screen": true
-    },
-    {
-      "id": "23c76f92edaebf28",
-      "channel": "world",
-      "headline_draft": "Venezuelan shot by ICE sentenced to time served, faces deportation",
-      "summary_draft": "Immigration lawyer says delivery driver will likely be transferred imminently into US immigration custody.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Thu, 17 Dec 2026 02:50:50 +0000"
     },
     {
       "id": "ed0714ba35d0d15e",
@@ -657,17 +645,6 @@
       "published": "Thu, 17 Dec 2026 01:48:50 +0000"
     },
     {
-      "id": "ad-house-server-audit-44",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "c8c0b7dc639c0147",
       "channel": "politics",
       "headline_draft": "Argentina suspends 2027 primaries, boosting Milei’s re-election prospects",
@@ -678,6 +655,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Thu, 17 Dec 2026 01:24:52 +0000"
+    },
+    {
+      "id": "ad-house-server-audit-44",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "9e54e809d9582c61",
@@ -716,17 +704,6 @@
       "published": "Thu, 17 Dec 2026 00:24:05 +0000"
     },
     {
-      "id": "ad-sponsor-slot-open-48",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Your ad here — CTT Media S$120/mo",
-      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
-      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
-      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "3c965a68722650e8",
       "channel": "war",
       "headline_draft": "Outrage after Israeli strike on UN facility in Syria kills four",
@@ -737,6 +714,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Thu, 17 Dec 2026 00:21:08 +0000"
+    },
+    {
+      "id": "ad-sponsor-slot-open-48",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "4a13632c7ab985f4",
@@ -775,17 +763,6 @@
       "published": "Wed, 16 Dec 2026 23:58:38 +0000"
     },
     {
-      "id": "ad-house-android-bundle-52",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Android Bundle — $29.99",
-      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
-      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "f2e0836aa8eae0f5",
       "channel": "world",
       "headline_draft": "Oil tanker sunk, four crew missing after attack off Djibouti",
@@ -796,6 +773,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Wed, 16 Dec 2026 23:57:32 +0000"
+    },
+    {
+      "id": "ad-house-android-bundle-52",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Android Bundle — $29.99",
+      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
+      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "4e7e31801d650750",
@@ -834,17 +822,6 @@
       "published": "Wed, 16 Dec 2026 22:32:00 +0000"
     },
     {
-      "id": "ad-house-everything-bundle-56",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "4322f2f4d09d5cbc",
       "channel": "world",
       "headline_draft": "Google agrees to $1bn settlement over AI use in schools",
@@ -855,6 +832,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Wed, 16 Dec 2026 21:48:39 +0000"
+    },
+    {
+      "id": "ad-house-everything-bundle-56",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "ee5cd3c87fb33729",
@@ -893,17 +881,6 @@
       "published": "Wed, 16 Dec 2026 20:50:26 +0000"
     },
     {
-      "id": "ad-house-server-audit-60",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "ef8a6c340f3c0301",
       "channel": "politics",
       "headline_draft": "Alaska says no criminality in same-name US Senate race investigation",
@@ -914,6 +891,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Wed, 16 Dec 2026 20:35:55 +0000"
+    },
+    {
+      "id": "ad-house-server-audit-60",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "1f21b1503fdf162f",
@@ -950,6 +938,18 @@
       "image_url": null,
       "image_credit": null,
       "published": "Wed, 16 Dec 2026 19:53:55 +0000"
+    },
+    {
+      "id": "3251afe19fa0e9c0",
+      "channel": "world",
+      "headline_draft": "New York AG probes Nvidia board on CEO’s affair",
+      "summary_draft": "AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's extramarital affairs.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Wed, 16 Dec 2026 19:24:52 +0000"
     },
     {
       "id": "ad-sponsor-slot-open-64",
