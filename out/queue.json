@@ -2,22 +2,22 @@
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-18 02:20",
+    "slot_sgt": "2026-12-18 06:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Danny Briggs to captain Sussex in T20 Blast",
-    "summary_draft": "Veteran spinner appointed after Tymal Mills opted not to continue in the role",
+    "headline_draft": "Tribe relishes Test debut, bat raise, bruises and all",
+    "summary_draft": "\"I'm in, batting three,\" he tells family WhatsApp group before going on to score a hard-fought half-century",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/312100/312138.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426804.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Danny Briggs to captain Sussex in T20 Blast\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122097311193590518"
+    "text": "🏏 Tribe relishes Test debut, bat raise, bruises and all\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122097445581590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-18 01:35",
+    "slot_sgt": "2026-12-18 05:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Marcos to name new Philippine vice president after Sara Duterte impeachment verdict",
@@ -31,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-18 01:50",
+    "slot_sgt": "2026-12-18 05:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "US Air Force officer first to be discharged for opposing Iran war",
-    "summary_draft": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
+    "headline_draft": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
+    "summary_draft": "This year alone, Berlin logged a total of 93 major weapons projects, valued at an estimated $65 billion.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 US Air Force officer first to be discharged for opposing Iran war\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss"
+    "text": "🪖 From Taurus to Leopards: Germany splashes $22 billion on major defense programs\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/"
   }
 ]
