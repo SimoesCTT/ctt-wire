@@ -1,0 +1,44 @@
+[
+  {
+    "channel": "cricket",
+    "page": "CTT Wire Cricket",
+    "slot_sgt": "2026-12-17 12:20",
+    "status": "queued",
+    "needs_rewrite": false,
+    "headline_draft": "Conway and Latham bat through wicketless first session on flat Adelaide pitch",
+    "summary_draft": "Australia's revamped attack did not particularly threaten on a sedate surface after New Zealand chose to bat",
+    "source": "ESPNcricinfo",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426700/426760.jpg",
+    "image_credit": "ESPNcricinfo",
+    "text": "🏏 Conway and Latham bat through wicketless first session on flat Adelaide pitch\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS"
+  },
+  {
+    "channel": "politics",
+    "page": "CTT Wire Politics",
+    "slot_sgt": "2026-12-17 12:35",
+    "status": "queued",
+    "needs_rewrite": false,
+    "headline_draft": "Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says",
+    "summary_draft": "A conviction could lead to her dismissal and disqualify her from holding public office in the future, potentially ending her presidential ambitions.",
+    "source": "CNA Asia",
+    "source_url": "https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711",
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--pHn56MaT--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-16T053818Z_2_LYNXNPEMBF0F8_RTROPTP_3_PHILIPPINES-POLITICS.JPG?itok=-VGIS0ti",
+    "image_credit": "CNA Asia",
+    "text": "🏛️ Philippine VP Duterte believes she has proved her innocence ahead of impeachment verdict, spokesperson says\n\nVia CNA Asia. Full story: https://www.channelnewsasia.com/asia/sara-duterte-philippine-vice-president-impeachment-6719711"
+  },
+  {
+    "channel": "war",
+    "page": "CTT Wire War",
+    "slot_sgt": "2026-12-17 12:50",
+    "status": "queued",
+    "needs_rewrite": false,
+    "headline_draft": "Outrage after Israeli strike on UN facility in Syria kills four",
+    "summary_draft": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "🪖 Outrage after Israeli strike on UN facility in Syria kills four\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss"
+  }
+]
