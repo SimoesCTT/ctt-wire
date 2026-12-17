@@ -11,7 +11,7 @@ Publishing only happens when CTT_GH_PUBLISH=1 (Actions variable) AND
 the secret is present; otherwise it is queue-only and exits cleanly.
 Tokens are never printed.
 """
-import json, os, sys, urllib.parse, urllib.request
+import json, os, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime
 from pathlib import Path
 
@@ -84,6 +84,17 @@ def main():
         try:
             receipt = graph_schedule(cred["page_id"], cred["token"], text, unix)
             post_id = receipt.get("id")
+        except urllib.error.HTTPError as e:
+            # FB error code/message only - never token/URL/body echo
+            try:
+                err = json.loads(e.read()).get("error", {})
+                detail = {k: err.get(k) for k in
+                          ("message", "type", "code", "error_subcode")}
+            except Exception:
+                detail = {}
+            results.append({"channel": item["channel"], "ok": False,
+                            "error": f"HTTP {e.code}", "fb_error": detail})
+            continue
         except Exception as e:  # never log token-bearing URL/body
             results.append({"channel": item["channel"], "ok": False,
                             "error": type(e).__name__})
