@@ -2,22 +2,22 @@
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-17 23:20",
+    "slot_sgt": "2026-12-18 02:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-    "summary_draft": "Bevon Jacobs and Gurinder Sandhu also played key roles as Hurricanes lost Owen and Meredith to injuries",
+    "headline_draft": "Danny Briggs to captain Sussex in T20 Blast",
+    "summary_draft": "Veteran spinner appointed after Tymal Mills opted not to continue in the role",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426803.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/312100/312138.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 All-round Labuschagne stars for Heat as wounded Hurricanes go down\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122097197337590518"
+    "text": "🏏 Danny Briggs to captain Sussex in T20 Blast\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567489.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122097311193590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-17 22:35",
+    "slot_sgt": "2026-12-18 01:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Marcos to name new Philippine vice president after Sara Duterte impeachment verdict",
@@ -31,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-17 22:50",
+    "slot_sgt": "2026-12-18 01:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Russia’s refusal to register military satellites raises concerns over space law",
-    "summary_draft": "Moscow’s move looks to be a deliberate policy decision to violate the UN Registration Convention, which it has abided by consistently for the past 60 years, according to experts.",
-    "source": "Breaking Defense",
-    "source_url": "https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/",
+    "headline_draft": "US Air Force officer first to be discharged for opposing Iran war",
+    "summary_draft": "An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Russia’s refusal to register military satellites raises concerns over space law\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/russias-refusal-to-register-military-satellites-raises-concerns-over-space-law/"
+    "text": "🪖 US Air Force officer first to be discharged for opposing Iran war\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss"
   }
 ]
