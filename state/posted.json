@@ -10,7 +10,8 @@
     "https://www.cricinfo.com/ci/content/story/1567453.html": "UNCONFIRMED service-restart during publish 2026-12-17 18:17 SGT run - do not repost; verify on CTT Wire Cricket Page (slot was 19:20 SGT)",
     "https://www.cricinfo.com/ci/content/story/1567457.html": "UNCONFIRMED timeout 2026-12-17 19:17 SGT run - do not repost; verify on CTT Wire Cricket Page (slot was 20:20 SGT)",
     "https://www.cricinfo.com/ci/content/story/1567406.html": null,
-    "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546": "SKIPPED classifier misfile (drug-smuggling, not war) 2026-12-17 - do not post"
+    "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546": "SKIPPED classifier misfile (drug-smuggling, not war) 2026-12-17 - do not post",
+    "https://www.cricinfo.com/ci/content/story/1567473.html": "https://facebook.com/1623752217478541_122097197337590518"
   },
   "posts": [
     {
@@ -77,7 +78,15 @@
       "post_url": null,
       "source_url": "https://www.cricinfo.com/ci/content/story/1567457.html",
       "note": "UNCONFIRMED local publish - do not repost"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 23:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122097197337590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567473.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 5
+  "ad_counter": 6
 }
