@@ -1,36 +1,22 @@
 [
   {
-    "channel": "football",
-    "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-17 20:05",
-    "status": "queued",
-    "needs_rewrite": false,
-    "headline_draft": "FIFA confirms all six host countries automatically qualify for the 2030 World Cup",
-    "summary_draft": "Argentina, Paraguay and Uruguay qualify despite hosting only one game each.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss",
-    "image_url": null,
-    "image_credit": null,
-    "text": "⚽ FIFA confirms all six host countries automatically qualify for the 2030 World Cup\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss"
-  },
-  {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-17 19:20",
+    "slot_sgt": "2026-12-17 22:20",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Openers hand England dominant start",
-    "summary_draft": "Ben Duckett and Emilio Gay both pass fifty as visitors reach lunch unscathed on first day",
+    "headline_draft": "Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory",
+    "summary_draft": "Matt Short top scored for Strikers with 78 off 40 balls as he and new signing Ben Stokes added 112 for the first wicket in Canberra",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426400/426427.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426600/426696.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Openers hand England dominant start\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567457.html?ex_cid=OTC-RSS"
+    "text": "🏏 Warner, Bancroft club fifties but Rauf seals Adelaide Strikers victory\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567380.html?ex_cid=OTC-RSS"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-17 19:35",
+    "slot_sgt": "2026-12-17 20:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Senate votes to oust Philippine Vice President Duterte from office",
@@ -44,15 +30,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-17 19:50",
+    "slot_sgt": "2026-12-17 20:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others",
-    "summary_draft": "The syndicate is suspected of smuggling about three tonnes of drugs worth RM156 million (US$37.2 million) through two Royal Malaysian Air Force bases since August 2024.",
-    "source": "CNA Asia",
-    "source_url": "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546",
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--PG8esPTb--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/17/devid-udin-malaysian-fugitive-afp.jpg?itok=COlkvBMK",
-    "image_credit": "CNA Asia",
-    "text": "🪖 Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others\n\nVia CNA Asia. Full story: https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546"
+    "headline_draft": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
+    "summary_draft": "In a special year-end edition of the Middle East Defense Digest, Breaking Defense’s Agnes Helou looks back at the biggest regional defense developments of 2026 and what to watch in 2027.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/",
+    "image_url": null,
+    "image_credit": null,
+    "text": "🪖 From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/"
   }
 ]
