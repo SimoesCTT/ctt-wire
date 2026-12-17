@@ -1,6 +1,16 @@
 {
   "posted_urls": {
-    "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar": "https://facebook.com/61597655160541/posts/pfbid07cTBRMVygJ5Tkma58zSG5UMHLGXSY9KZHsWpaWPpzMRBesNew3FPHcNY7W1nR21il/"
+    "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar": "https://facebook.com/61597655160541/posts/pfbid07cTBRMVygJ5Tkma58zSG5UMHLGXSY9KZHsWpaWPpzMRBesNew3FPHcNY7W1nR21il/",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title": "duplicate of PSG story already posted 2026-12-17: https://facebook.com/61597655160541/posts/pfbid07cTBRMVygJ5Tkma58zSG5UMHLGXSY9KZHsWpaWPpzMRBesNew3FPHcNY7W1nR21il/",
+    "https://www.cricinfo.com/ci/content/story/1567408.html": "UNCONFIRMED timeout 2026-12-17 13:17 SGT run - do not repost; verify on CTT Wire Cricket Page",
+    "https://www.cricinfo.com/ci/content/story/1567400.html": null,
+    "https://www.cricinfo.com/ci/content/story/1567412.html": null,
+    "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup": null,
+    "https://www.cricinfo.com/ci/content/story/1567431.html": null,
+    "https://www.cricinfo.com/ci/content/story/1567453.html": "UNCONFIRMED service-restart during publish 2026-12-17 18:17 SGT run - do not repost; verify on CTT Wire Cricket Page (slot was 19:20 SGT)",
+    "https://www.cricinfo.com/ci/content/story/1567457.html": "UNCONFIRMED timeout 2026-12-17 19:17 SGT run - do not repost; verify on CTT Wire Cricket Page (slot was 20:20 SGT)",
+    "https://www.cricinfo.com/ci/content/story/1567406.html": null,
+    "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546": "SKIPPED classifier misfile (drug-smuggling, not war) 2026-12-17 - do not post"
   },
   "posts": [
     {
@@ -9,7 +19,65 @@
       "date_sgt": "2026-12-17",
       "post_url": "https://facebook.com/61597655160541/posts/pfbid07cTBRMVygJ5Tkma58zSG5UMHLGXSY9KZHsWpaWPpzMRBesNew3FPHcNY7W1nR21il/",
       "source_url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 15:20:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567400.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 16:20:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567412.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 17:05:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.aljazeera.com/sports/2026/12/17/fifa-confirms-all-six-host-countries-automatically-qualify-for-the-2030-world-cup?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 17:20:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567431.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 21:20:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567406.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 19:20:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567453.html",
+      "note": "UNCONFIRMED local publish - do not repost"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-17",
+      "scheduled_sgt": "2026-12-17 20:20:00+08:00",
+      "post_url": null,
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567457.html",
+      "note": "UNCONFIRMED local publish - do not repost"
     }
   ],
-  "ad_counter": 0
+  "ad_counter": 5
 }
