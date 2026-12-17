@@ -1,0 +1,32 @@
+name: CTT Wire hourly bot
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ctt-wire-hourly
+  cancel-in-progress: false
+jobs:
+  wire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch, classify, queue (hourly, staggered slots SGT)
+        run: python3 bot/auto_poster.py plan
+      - name: Publish via Graph API when enabled, else queue-only
+        env:
+          CTT_GH_PUBLISH: ${{ vars.CTT_GH_PUBLISH }}
+          FB_PAGE_TOKENS_JSON: ${{ secrets.FB_PAGE_TOKENS_JSON }}
+        run: python3 bot/gh_publish.py
+      - name: Commit wire, queue and dedupe state
+        run: |
+          git config user.name "CTT Wire Bot"
+          git config user.email "ctt-wire@users.noreply.github.com"
+          git add out/wire.json out/queue.json state/posted.json
+          git diff --cached --quiet || git commit -m "CTT Wire hourly edition $(date -u +%FT%TZ)"
+          git push
