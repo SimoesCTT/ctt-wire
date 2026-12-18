@@ -20,7 +20,9 @@
     "https://www.cricinfo.com/ci/content/story/1567502.html": "https://facebook.com/1623752217478541_122097729177590518",
     "https://www.cricinfo.com/ci/content/story/1567542.html": "https://facebook.com/1623752217478541_122098117347590518",
     "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form": "https://facebook.com/1425856537287656_122100091935588505",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars": "https://facebook.com/1623752217478541_122098336881590518"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars": "https://facebook.com/1623752217478541_122098336881590518",
+    "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271": "https://facebook.com/1425856537287656_122100245739588505",
+    "https://www.cricinfo.com/ci/content/story/1567607.html": "https://facebook.com/1623752217478541_122098460085590518"
   },
   "posts": [
     {
@@ -167,7 +169,23 @@
       "scheduled_sgt": "2026-12-19 03:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122098336881590518",
       "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-19",
+      "scheduled_sgt": "2026-12-19 07:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122100245739588505",
+      "source_url": "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-19",
+      "scheduled_sgt": "2026-12-19 07:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122098460085590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 15
+  "ad_counter": 17
 }
