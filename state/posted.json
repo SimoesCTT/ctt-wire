@@ -13,7 +13,9 @@
     "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546": "SKIPPED classifier misfile (drug-smuggling, not war) 2026-12-17 - do not post",
     "https://www.cricinfo.com/ci/content/story/1567473.html": "https://facebook.com/1623752217478541_122097197337590518",
     "https://www.cricinfo.com/ci/content/story/1567489.html": "https://facebook.com/1623752217478541_122097311193590518",
-    "https://www.cricinfo.com/ci/content/story/1567492.html": "https://facebook.com/1623752217478541_122097445581590518"
+    "https://www.cricinfo.com/ci/content/story/1567492.html": "https://facebook.com/1623752217478541_122097445581590518",
+    "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-and-2034-world-cup-fifa-confirms-6724216": "https://facebook.com/1425856537287656_122099350371588505",
+    "https://www.cricinfo.com/ci/content/story/1567493.html": "https://facebook.com/1623752217478541_122097541413590518"
   },
   "posts": [
     {
@@ -104,7 +106,23 @@
       "scheduled_sgt": "2026-12-18 06:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122097445581590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1567492.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-18",
+      "scheduled_sgt": "2026-12-18 09:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122099350371588505",
+      "source_url": "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-and-2034-world-cup-fifa-confirms-6724216"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-18",
+      "scheduled_sgt": "2026-12-18 09:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122097541413590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567493.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 8
+  "ad_counter": 10
 }
