@@ -1,23 +1,38 @@
 [
   {
-    "channel": "cricket",
-    "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-18 22:20",
+    "channel": "football",
+    "page": "CTT Wire Football",
+    "slot_sgt": "2026-12-19 03:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Baker bursts into contest as England leave South Africa on the ropes",
-    "summary_draft": "Hosts brace for sizeable deficit after losing four more wickets in afternoon session",
-    "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426862.jpg",
-    "image_credit": "ESPNcricinfo",
-    "text": "🏏 Baker bursts into contest as England leave South Africa on the ropes\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122098117347590518"
+    "headline_draft": "Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form",
+    "summary_draft": "Fresh off reaching the League Cup semifinal, fourth-placed Liverpool host 12th-placed Spurs in the Premier League.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "⚽ Liverpool vs Tottenham Hotspur: Premier League – Predictions, teams, form\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122100091935588505"
+  },
+  {
+    "channel": "cricket",
+    "page": "CTT Wire Cricket",
+    "slot_sgt": "2026-12-19 03:20",
+    "status": "scheduled",
+    "needs_rewrite": false,
+    "headline_draft": "IPL vs PSL: The battle for cricket’s biggest stars",
+    "summary_draft": "The Pakistan Super League is attracting major international cricket stars with lucrative deals.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "🏏 IPL vs PSL: The battle for cricket’s biggest stars\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars?traffic_source=rss",
+    "post_url": "https://facebook.com/1623752217478541_122098336881590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-18 22:35",
+    "slot_sgt": "2026-12-19 03:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "UMNO says it remains in Anwar's unity government amid talk of withdrawal",
@@ -31,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-18 22:50",
+    "slot_sgt": "2026-12-19 03:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
-    "summary_draft": "This year alone, Berlin logged a total of 93 major weapons projects, valued at an estimated $65 billion.",
-    "source": "Breaking Defense",
-    "source_url": "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/",
+    "headline_draft": "Why Iran is demanding compensation from five Arab countries over Iran war",
+    "summary_draft": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 From Taurus to Leopards: Germany splashes $22 billion on major defense programs\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs/"
+    "text": "🪖 Why Iran is demanding compensation from five Arab countries over Iran war\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss"
   }
 ]
