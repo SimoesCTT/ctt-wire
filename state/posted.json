@@ -17,7 +17,8 @@
     "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-and-2034-world-cup-fifa-confirms-6724216": "https://facebook.com/1425856537287656_122099350371588505",
     "https://www.cricinfo.com/ci/content/story/1567493.html": "https://facebook.com/1623752217478541_122097541413590518",
     "https://www.channelnewsasia.com/business/netflix-wins-us-rights-2030-2034-world-cup-6724216": "https://facebook.com/1425856537287656_122099551119588505",
-    "https://www.cricinfo.com/ci/content/story/1567502.html": "https://facebook.com/1623752217478541_122097729177590518"
+    "https://www.cricinfo.com/ci/content/story/1567502.html": "https://facebook.com/1623752217478541_122097729177590518",
+    "https://www.cricinfo.com/ci/content/story/1567542.html": "https://facebook.com/1623752217478541_122098117347590518"
   },
   "posts": [
     {
@@ -140,7 +141,15 @@
       "scheduled_sgt": "2026-12-18 15:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122097729177590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1567502.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-18",
+      "scheduled_sgt": "2026-12-18 22:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122098117347590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567542.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 12
+  "ad_counter": 13
 }
