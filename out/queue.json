@@ -1,23 +1,38 @@
 [
   {
-    "channel": "cricket",
-    "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-19 10:20",
+    "channel": "football",
+    "page": "CTT Wire Football",
+    "slot_sgt": "2026-12-19 16:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes",
-    "summary_draft": "England fast bowler explains rationale behind choosing to play T20 cricket ahead of a big Test summer",
+    "headline_draft": "Hull City under investigation by regulator over stadium security disclosure",
+    "summary_draft": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "⚽ Hull City under investigation by regulator over stadium security disclosure\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122100535305588505"
+  },
+  {
+    "channel": "cricket",
+    "page": "CTT Wire Cricket",
+    "slot_sgt": "2026-12-19 16:20",
+    "status": "scheduled",
+    "needs_rewrite": false,
+    "headline_draft": "Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance",
+    "summary_draft": "At tea on day three, Australia were seven down and trailed by 94 runs",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426857.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426877.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Baker looks forward to 'phenomenal' IPL learnings ahead of the 2027 Ashes\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122098564107590518"
+    "text": "🏏 Head hits fifth Adelaide century but Nathan Smith keeps Test in the balance\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122098749393590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-19 10:35",
+    "slot_sgt": "2026-12-19 16:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "UMNO says it remains in Anwar's unity government amid talk of withdrawal",
@@ -31,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-19 10:50",
+    "slot_sgt": "2026-12-19 16:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-    "summary_draft": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+    "headline_draft": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+    "summary_draft": "The Army had an eventful 2026, marked by leadership shakeups, efforts to modernize Arctic warfare and develop lower-cost munitions, and a strategic shift toward more centralized guidance under acting Chief of Staff Gen. Christopher LaNeve.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+    "text": "🪖 From the departure of two top Army leaders to a new campaign plan: 2026 in review\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review/"
   }
 ]
