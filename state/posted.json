@@ -26,7 +26,9 @@
     "https://www.cricinfo.com/ci/content/story/1567605.html": "https://facebook.com/1623752217478541_122098564107590518",
     "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league": "https://facebook.com/1425856537287656_122100535305588505",
     "https://www.cricinfo.com/ci/content/story/1567624.html": "https://facebook.com/1623752217478541_122098749393590518",
-    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings": "https://facebook.com/1623752217478541_122099007765590518"
+    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings": "https://facebook.com/1623752217478541_122099007765590518",
+    "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league": "https://facebook.com/1425856537287656_122100966213588505",
+    "https://www.cricinfo.com/ci/content/story/1567729.html": "https://facebook.com/1623752217478541_122099195139590518"
   },
   "posts": [
     {
@@ -221,7 +223,23 @@
       "scheduled_sgt": "2026-12-19 22:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122099007765590518",
       "source_url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-20",
+      "scheduled_sgt": "2026-12-20 03:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122100966213588505",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-20",
+      "scheduled_sgt": "2026-12-20 03:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122099195139590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567729.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 21
+  "ad_counter": 23
 }
