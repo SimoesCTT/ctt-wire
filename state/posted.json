@@ -25,7 +25,8 @@
     "https://www.cricinfo.com/ci/content/story/1567607.html": "https://facebook.com/1623752217478541_122098460085590518",
     "https://www.cricinfo.com/ci/content/story/1567605.html": "https://facebook.com/1623752217478541_122098564107590518",
     "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league": "https://facebook.com/1425856537287656_122100535305588505",
-    "https://www.cricinfo.com/ci/content/story/1567624.html": "https://facebook.com/1623752217478541_122098749393590518"
+    "https://www.cricinfo.com/ci/content/story/1567624.html": "https://facebook.com/1623752217478541_122098749393590518",
+    "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings": "https://facebook.com/1623752217478541_122099007765590518"
   },
   "posts": [
     {
@@ -212,7 +213,15 @@
       "scheduled_sgt": "2026-12-19 16:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122098749393590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1567624.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-19",
+      "scheduled_sgt": "2026-12-19 22:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122099007765590518",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/19/marco-jansen-indian-premier-league-cricket-ipl-ricky-ponting-punjab-kings?traffic_source=rss"
     }
   ],
-  "ad_counter": 20
+  "ad_counter": 21
 }
