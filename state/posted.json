@@ -22,7 +22,8 @@
     "https://www.aljazeera.com/sports/2026/12/18/liverpool-vs-tottenham-hotspur-premier-league-predictions-teams-form": "https://facebook.com/1425856537287656_122100091935588505",
     "https://www.aljazeera.com/video/newsfeed/2026/12/18/ipl-vs-psl-the-battle-for-crickets-biggest-stars": "https://facebook.com/1623752217478541_122098336881590518",
     "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271": "https://facebook.com/1425856537287656_122100245739588505",
-    "https://www.cricinfo.com/ci/content/story/1567607.html": "https://facebook.com/1623752217478541_122098460085590518"
+    "https://www.cricinfo.com/ci/content/story/1567607.html": "https://facebook.com/1623752217478541_122098460085590518",
+    "https://www.cricinfo.com/ci/content/story/1567605.html": "https://facebook.com/1623752217478541_122098564107590518"
   },
   "posts": [
     {
@@ -185,7 +186,15 @@
       "scheduled_sgt": "2026-12-19 07:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122098460085590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1567607.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-19",
+      "scheduled_sgt": "2026-12-19 10:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122098564107590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567605.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 17
+  "ad_counter": 18
 }
