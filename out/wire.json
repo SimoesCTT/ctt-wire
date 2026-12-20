@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T22:04:43.221948+00:00",
+  "generated": "2026-12-20T00:54:26.923288+00:00",
   "publisher": "CTT Wire (SimoesCTT)",
   "channels": [
     "football",
@@ -18,6 +18,18 @@
     "in_feed_every": 4
   },
   "items": [
+    {
+      "id": "a386c723e5111f61",
+      "channel": "singapore",
+      "headline_draft": "Why the ‘honey trap’ label cuts deep for women of Chinese descent",
+      "summary_draft": "In the wake of Nvidia chief Jensen Huang’s affair, six women tell CNA how \"honey trap\" jokes reinforce longstanding racial and gender stereotypes, with consequences that extend well beyond social media.",
+      "needs_rewrite": true,
+      "source": "CNA Asia",
+      "source_url": "https://www.channelnewsasia.com/east-asia/chinese-asian-women-honeytrap-stigma-stereotype-6722621",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--0DleWbLn--/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/17/chinese-honeypot-honey-trap-women-spy-jensen-huang-scandal-gfx-cna.PNG?itok=ECRdIX-9",
+      "image_credit": "CNA Asia",
+      "published": "Sun, 20 Dec 2026 06:00:00 +0800"
+    },
     {
       "id": "1820566c0439bf1a",
       "channel": "singapore",
@@ -55,6 +67,17 @@
       "published": "Sat, 19 Dec 2026 09:13:00 +0800"
     },
     {
+      "id": "ad-house-android-bundle-4",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Android Bundle — $29.99",
+      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
+      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "3f2a3820c939043c",
       "channel": "singapore",
       "headline_draft": "US blacklists Megaspeed Indonesia, a cloud provider at centre of Nvidia scandal",
@@ -65,17 +88,6 @@
       "image_url": "https://dam.mediacorp.sg/image/upload/s--kStmBC7Q--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2025-01-15t173151z_2_lynxmpel0e0q7_rtroptp_3_usa-china-biotechnology.jpg?itok=vjjMqfso",
       "image_credit": "CNA Asia",
       "published": "Sat, 19 Dec 2026 06:52:03 +0800"
-    },
-    {
-      "id": "ad-house-android-bundle-4",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Android Bundle — $29.99",
-      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
-      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "95b1867226de1933",
@@ -114,6 +126,17 @@
       "published": "Fri, 18 Dec 2026 21:07:32 +0800"
     },
     {
+      "id": "ad-house-everything-bundle-8",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "23e4671d1da20795",
       "channel": "singapore",
       "headline_draft": "China reports first Mers cases since 2015, with one death",
@@ -124,17 +147,6 @@
       "image_url": "https://dam.mediacorp.sg/image/upload/s--nAycvWrJ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-17T083827Z_2_LYNXNPEMBG0Q1_RTROPTP_3_CHINA-REGULATION-OFFSHORE-LISTINGS.JPG?itok=l9hAcoBV",
       "image_credit": "CNA Asia",
       "published": "Fri, 18 Dec 2026 20:30:08 +0800"
-    },
-    {
-      "id": "ad-house-everything-bundle-8",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "beba5301513d4218",
@@ -173,6 +185,17 @@
       "published": "Fri, 18 Dec 2026 18:24:38 +0800"
     },
     {
+      "id": "ad-house-server-audit-12",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "00c0651b5f240bb5",
       "channel": "singapore",
       "headline_draft": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
@@ -183,17 +206,6 @@
       "image_url": "https://dam.mediacorp.sg/image/upload/s--64E543Ag--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-18T093248Z_1_LYNXNPEMBH0TU_RTROPTP_3_UKRAINE-CRISIS-SOUTHEASTASIA.JPG?itok=c1CVx3hK",
       "image_credit": "CNA Asia",
       "published": "Fri, 18 Dec 2026 17:59:39 +0800"
-    },
-    {
-      "id": "ad-house-server-audit-12",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "57427f3be25599d4",
@@ -220,18 +232,6 @@
       "published": "Fri, 18 Dec 2026 15:21:00 +0800"
     },
     {
-      "id": "7cf3ac08f5d086b6",
-      "channel": "singapore",
-      "headline_draft": "The twin trials dragging down a Filipino political dynasty",
-      "summary_draft": "Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.",
-      "needs_rewrite": true,
-      "source": "CNA Asia",
-      "source_url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--liBh9bDd--/c_crop,h_1125,w_2000,x_0,y_55/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/18/2026-12-17t092734z_2018743699_rc294bao0lr3_rtrmadp_3_philippines-politics-conviction.JPG?itok=0Sug8uBd",
-      "image_credit": "CNA Asia",
-      "published": "Fri, 18 Dec 2026 14:30:00 +0800"
-    },
-    {
       "id": "7696006a2f1369c9",
       "channel": "singapore",
       "headline_draft": "India coal mine blast kills 42, few hopes left for trapped workers",
@@ -253,6 +253,18 @@
       "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
       "dismissible": true,
       "never_full_screen": true
+    },
+    {
+      "id": "7cf3ac08f5d086b6",
+      "channel": "singapore",
+      "headline_draft": "The twin trials dragging down a Filipino political dynasty",
+      "summary_draft": "Sara Duterte’s removal brings a new phase of political uncertainty to a country that is already struggling with a slowing economy, a corruption scandal involving public funds and hostility with Beijing in the South China Sea.",
+      "needs_rewrite": true,
+      "source": "CNA Asia",
+      "source_url": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--liBh9bDd--/c_crop,h_1125,w_2000,x_0,y_55/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/18/2026-12-17t092734z_2018743699_rc294bao0lr3_rtrmadp_3_philippines-politics-conviction.JPG?itok=0Sug8uBd",
+      "image_credit": "CNA Asia",
+      "published": "Fri, 18 Dec 2026 14:30:00 +0800"
     },
     {
       "id": "27ffe79e957ba928",
@@ -291,18 +303,6 @@
       "published": "Fri, 18 Dec 2026 12:31:00 +0800"
     },
     {
-      "id": "9af3ac020a38c731",
-      "channel": "singapore",
-      "headline_draft": "Bank of Japan raises rates to 31-year high, signals more hikes",
-      "summary_draft": "The Bank of Japan signalled further interest rate hikes could follow as a weakening yen, rising energy costs and labour shortages fuel inflation concerns.",
-      "needs_rewrite": true,
-      "source": "CNA Asia",
-      "source_url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--LXM9C9Of--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-10T010334Z_1_LYNXMPEMB903I_RTROPTP_3_JAPAN-BOJ.JPG?itok=JSDcsXcC",
-      "image_credit": "CNA Asia",
-      "published": "Fri, 18 Dec 2026 11:20:00 +0800"
-    },
-    {
       "id": "ad-house-android-bundle-20",
       "channel": "ad",
       "type": "banner_house_ad",
@@ -314,6 +314,18 @@
       "never_full_screen": true
     },
     {
+      "id": "68d40f1cb2e4aad2",
+      "channel": "business",
+      "headline_draft": "CNA Explains: What happens if you mistakenly transfer money to the wrong PayNow account?",
+      "summary_draft": "A mistaken PayNow transfer to a recycled mobile number has sparked debate online. What obligations do banks have to help recover the funds, and are unintended recipients legally required to return the money?",
+      "needs_rewrite": true,
+      "source": "CNA Business",
+      "source_url": "https://www.channelnewsasia.com/singapore/paynow-mistaken-transfer-wrong-account-6716801",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--8AIdjiVI--/c_crop,h_538,w_958,x_0,y_1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/paynow-app--2-_0.jpg?itok=5SGLHlwv",
+      "image_credit": "CNA Business",
+      "published": "Sun, 20 Dec 2026 06:07:09 +0800"
+    },
+    {
       "id": "2723bbe467e43700",
       "channel": "business",
       "headline_draft": "US mulls AI role in air traffic control: New York Times",
@@ -321,9 +333,9 @@
       "needs_rewrite": true,
       "source": "CNA Business",
       "source_url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--8Oy-GoQh--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-24T234307Z_1_LYNXNPEMAN23L_RTROPTP_3_USA-THANKSGIVING-TRAVEL.JPG?itok=8Ho5K_ki",
+      "image_url": "https://dam.mediacorp.sg/image/upload/s--BffnFKfS--/c_crop,h_449,w_799,x_1,y_84/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-11-24T234307Z_1_LYNXNPEMAN23L_RTROPTP_3_USA-THANKSGIVING-TRAVEL.JPG?itok=8Ho5K_ki",
       "image_credit": "CNA Business",
-      "published": "Sun, 20 Dec 2026 00:42:18 +0800"
+      "published": "Sun, 20 Dec 2026 00:42:00 +0800"
     },
     {
       "id": "296f6c374e803024",
@@ -350,6 +362,17 @@
       "published": "Sat, 19 Dec 2026 11:42:33 +0800"
     },
     {
+      "id": "ad-house-everything-bundle-24",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "a997cd74971238ff",
       "channel": "business",
       "headline_draft": "Australian retailer Kmart apologises after customers hit in cyberattack",
@@ -360,17 +383,6 @@
       "image_url": "https://dam.mediacorp.sg/image/upload/s--LpvpyH3A--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/virus_outbreak_australia_39800.jpg?itok=IChjVnM1",
       "image_credit": "CNA Business",
       "published": "Sat, 19 Dec 2026 11:06:00 +0800"
-    },
-    {
-      "id": "ad-house-everything-bundle-24",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "42946dc0b0cbf51b",
@@ -409,6 +421,17 @@
       "published": "Sat, 19 Dec 2026 06:00:00 +0800"
     },
     {
+      "id": "ad-house-server-audit-28",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "de3b0192f03307d0",
       "channel": "business",
       "headline_draft": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
@@ -419,17 +442,6 @@
       "image_url": "https://dam.mediacorp.sg/image/upload/s--0eawTe4l--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-18T211338Z_2_LYNXNPEMBH1Z8_RTROPTP_3_OPENAI-CHINA.JPG?itok=BHYu3vMk",
       "image_credit": "CNA Business",
       "published": "Sat, 19 Dec 2026 05:13:38 +0800"
-    },
-    {
-      "id": "ad-house-server-audit-28",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "c8e48520ef00a8e5",
@@ -468,6 +480,17 @@
       "published": "Sat, 19 Dec 2026 01:01:07 +0800"
     },
     {
+      "id": "ad-sponsor-slot-open-32",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "a4dcdf1669dbbf00",
       "channel": "business",
       "headline_draft": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
@@ -478,17 +501,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Sat, 19 Dec 2026 00:19:30 +0800"
-    },
-    {
-      "id": "ad-sponsor-slot-open-32",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Your ad here — CTT Media S$120/mo",
-      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
-      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
-      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "0de5673ad64e32a5",
@@ -527,6 +539,17 @@
       "published": "Fri, 18 Dec 2026 19:01:43 +0800"
     },
     {
+      "id": "ad-house-android-bundle-36",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Android Bundle — $29.99",
+      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
+      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "574387383085e01e",
       "channel": "business",
       "headline_draft": "AI boom fuels stronger Dutch economic growth, central bank says",
@@ -537,17 +560,6 @@
       "image_url": "https://dam.mediacorp.sg/image/upload/s--tRKUcStB--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-18T103510Z_1_LYNXNPEMBH0Z3_RTROPTP_3_US-CHIPS-CHINA-ASML.JPG?itok=EfxibKUy",
       "image_credit": "CNA Business",
       "published": "Fri, 18 Dec 2026 18:35:10 +0800"
-    },
-    {
-      "id": "ad-house-android-bundle-36",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Android Bundle — $29.99",
-      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
-      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "f712c82a2ddec873",
@@ -562,16 +574,157 @@
       "published": "Fri, 18 Dec 2026 18:30:00 +0800"
     },
     {
-      "id": "e92dadcb1d96b6be",
-      "channel": "business",
-      "headline_draft": "Exclusive-Kazakhstan's Lavrentyev Group considered Raiffeisen Russia buy, document shows",
-      "summary_draft": "",
+      "id": "1be756e5ec764157",
+      "channel": "world",
+      "headline_draft": "Cuban president warns of ‘Hell on Earth’ if US invades",
+      "summary_draft": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
       "needs_rewrite": true,
-      "source": "CNA Business",
-      "source_url": "https://www.channelnewsasia.com/business/exclusive-kazakhstans-lavrentyev-group-considered-raiffeisen-russia-buy-document-shows-6725386",
-      "image_url": "https://dam.mediacorp.sg/image/upload/s--WudgU_fs--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-18T084655Z_1_LYNXNPEMBH0QU_RTROPTP_3_RUSSIA-RAIFFEISEN-M-A-LAVRENTYEV.JPG?itok=QXmYgBTH",
-      "image_credit": "CNA Business",
-      "published": "Fri, 18 Dec 2026 18:18:24 +0800"
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sun, 20 Dec 2026 00:05:33 +0000"
+    },
+    {
+      "id": "ee17b3b0c9c8f52c",
+      "channel": "politics",
+      "headline_draft": "Anti-govt protests erupt in Israel",
+      "summary_draft": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sun, 20 Dec 2026 00:04:24 +0000"
+    },
+    {
+      "id": "ad-house-everything-bundle-40",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
+      "id": "4f2dcfa93f2a5c20",
+      "channel": "world",
+      "headline_draft": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+      "summary_draft": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sun, 20 Dec 2026 00:00:26 +0000"
+    },
+    {
+      "id": "4c6bc7b21c6a8243",
+      "channel": "world",
+      "headline_draft": "Why has Nigeria’s national power grid crashed again?",
+      "summary_draft": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 23:48:26 +0000"
+    },
+    {
+      "id": "319e0f63081e49d8",
+      "channel": "world",
+      "headline_draft": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+      "summary_draft": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 23:46:30 +0000"
+    },
+    {
+      "id": "d081f53060d26ce2",
+      "channel": "world",
+      "headline_draft": "Iran claims the US is arming dissidents. Is it true?",
+      "summary_draft": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 23:44:32 +0000"
+    },
+    {
+      "id": "ad-house-server-audit-44",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
+      "id": "709e04de5aa670e5",
+      "channel": "world",
+      "headline_draft": "UN set for caretaker leader: Here’s what we know",
+      "summary_draft": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 23:11:19 +0000"
+    },
+    {
+      "id": "e2cf3cdf1a74fec9",
+      "channel": "football",
+      "headline_draft": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "summary_draft": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 22:11:36 +0000"
+    },
+    {
+      "id": "6654d2e12bc6ef85",
+      "channel": "world",
+      "headline_draft": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "summary_draft": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 22:00:39 +0000"
+    },
+    {
+      "id": "d3a1d58249f95884",
+      "channel": "world",
+      "headline_draft": "Police fire tear gas as anti-government protests sweep France",
+      "summary_draft": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+      "needs_rewrite": true,
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+      "image_url": null,
+      "image_credit": null,
+      "published": "Sat, 19 Dec 2026 21:53:46 +0000"
+    },
+    {
+      "id": "ad-sponsor-slot-open-48",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "8799887db440f182",
@@ -598,17 +751,6 @@
       "published": "Sat, 19 Dec 2026 20:56:48 +0000"
     },
     {
-      "id": "ad-house-everything-bundle-40",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "c2490b29f95477e5",
       "channel": "world",
       "headline_draft": "Israel imposes sweeping movement restrictions across West Bank",
@@ -631,6 +773,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Sat, 19 Dec 2026 20:24:59 +0000"
+    },
+    {
+      "id": "ad-house-android-bundle-52",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Android Bundle — $29.99",
+      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
+      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "ebbd9f84d90dd5e3",
@@ -657,17 +810,6 @@
       "published": "Sat, 19 Dec 2026 20:00:48 +0000"
     },
     {
-      "id": "ad-house-server-audit-44",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "61dafef89993a3bf",
       "channel": "world",
       "headline_draft": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
@@ -690,6 +832,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Sat, 19 Dec 2026 19:52:46 +0000"
+    },
+    {
+      "id": "ad-house-everything-bundle-56",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "4ce9a4b23af523ca",
@@ -716,17 +869,6 @@
       "published": "Sat, 19 Dec 2026 19:28:57 +0000"
     },
     {
-      "id": "ad-sponsor-slot-open-48",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Your ad here — CTT Media S$120/mo",
-      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
-      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
-      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "a1d7cdf284a43a62",
       "channel": "world",
       "headline_draft": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
@@ -749,6 +891,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Sat, 19 Dec 2026 17:52:54 +0000"
+    },
+    {
+      "id": "ad-house-server-audit-60",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "ed660e6db98a6853",
@@ -775,17 +928,6 @@
       "published": "Sat, 19 Dec 2026 17:20:20 +0000"
     },
     {
-      "id": "ad-house-android-bundle-52",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Android Bundle — $29.99",
-      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
-      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
       "id": "7035cb76fb8b7d48",
       "channel": "world",
       "headline_draft": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
@@ -798,146 +940,27 @@
       "published": "Sat, 19 Dec 2026 17:19:35 +0000"
     },
     {
-      "id": "b8cb26016c3b638c",
-      "channel": "world",
-      "headline_draft": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "summary_draft": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 16:46:55 +0000"
-    },
-    {
-      "id": "265f613ac6fc764d",
-      "channel": "world",
-      "headline_draft": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "summary_draft": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 15:45:05 +0000"
-    },
-    {
-      "id": "3bead2c0fcbce038",
-      "channel": "world",
-      "headline_draft": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-      "summary_draft": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 15:11:58 +0000"
-    },
-    {
-      "id": "ad-house-everything-bundle-56",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
-      "id": "2478fc1811f39224",
-      "channel": "world",
-      "headline_draft": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-      "summary_draft": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 15:11:18 +0000"
-    },
-    {
-      "id": "5ef580c3ff15ff33",
-      "channel": "world",
-      "headline_draft": "Mahjong revival: Why young Americans are trading phones for tiles",
-      "summary_draft": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 14:28:08 +0000"
-    },
-    {
-      "id": "9cf7920dc641a820",
-      "channel": "world",
-      "headline_draft": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "summary_draft": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 14:07:34 +0000"
-    },
-    {
-      "id": "6887224221f7e95d",
-      "channel": "world",
-      "headline_draft": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
-      "summary_draft": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 13:41:45 +0000"
-    },
-    {
-      "id": "ad-house-server-audit-60",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
-    },
-    {
-      "id": "acc42eeea294dabd",
-      "channel": "world",
-      "headline_draft": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
-      "summary_draft": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 13:33:31 +0000"
-    },
-    {
-      "id": "71ed4273f20c2a7d",
-      "channel": "world",
-      "headline_draft": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
-      "summary_draft": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
-      "needs_rewrite": true,
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss",
-      "image_url": null,
-      "image_credit": null,
-      "published": "Sat, 19 Dec 2026 13:29:43 +0000"
-    },
-    {
-      "id": "5b967ab405f36224",
+      "id": "49faa95cea4d195e",
       "channel": "cricket",
-      "headline_draft": "Harmanpreet, Ghosh, Mandhana and Shafali power India to series victory",
-      "summary_draft": "The batters led India to 366, before Sayali Satghare's four early wickets blew South Africa away",
+      "headline_draft": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
+      "summary_draft": "The ACA also reviewed his IPL contract and concluded he was free to pursue an opportunity elsewhere",
       "needs_rewrite": true,
       "source": "ESPNcricinfo",
-      "source_url": "https://www.cricinfo.com/ci/content/story/1567738.html?ex_cid=OTC-RSS",
-      "image_url": "http://p.imgci.com/db/PICTURES/CMS/426900/426936.jpg",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
+      "image_url": "http://p.imgci.com/db/PICTURES/CMS/417000/417047.jpg",
       "image_credit": "ESPNcricinfo",
-      "published": "Sat, 19 Dec 2026 20:09:19 GMT"
+      "published": "Sat, 19 Dec 2026 23:28:04 GMT"
+    },
+    {
+      "id": "ad-sponsor-slot-open-64",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
     },
     {
       "id": "ee41face80bffdf5",
@@ -950,17 +973,6 @@
       "image_url": "http://p.imgci.com/db/PICTURES/CMS/426900/426937.jpg",
       "image_credit": "ESPNcricinfo",
       "published": "Sat, 19 Dec 2026 18:42:54 GMT"
-    },
-    {
-      "id": "ad-sponsor-slot-open-64",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Your ad here — CTT Media S$120/mo",
-      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
-      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
-      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "0ce897eec01e7c6b",
@@ -997,18 +1009,6 @@
       "image_url": "http://p.imgci.com/db/PICTURES/CMS/426900/426915.jpg",
       "image_credit": "ESPNcricinfo",
       "published": "Sat, 19 Dec 2026 17:34:22 GMT"
-    },
-    {
-      "id": "49faa95cea4d195e",
-      "channel": "cricket",
-      "headline_draft": "Mitchell Marsh had 'every right' to leave IPL for PSL, says ACA CEO",
-      "summary_draft": "The ACA also reviewed his IPL contract and concluded he was free to pursue an opportunity elsewhere",
-      "needs_rewrite": true,
-      "source": "ESPNcricinfo",
-      "source_url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS",
-      "image_url": "http://p.imgci.com/db/PICTURES/CMS/417000/417047.jpg",
-      "image_credit": "ESPNcricinfo",
-      "published": "Sat, 19 Dec 2026 17:33:00 GMT"
     },
     {
       "id": "ad-house-android-bundle-68",
@@ -1376,6 +1376,18 @@
       "never_full_screen": true
     },
     {
+      "id": "b4744e15ae83367f",
+      "channel": "cricket",
+      "headline_draft": "How Sonny Baker became the IPL's highest-paid Englishman",
+      "summary_draft": "Fast bowler was hesitant to enter auction because of concerns over his workload, but took plunge and ended up signed for eye-watering INR 24 crore",
+      "needs_rewrite": true,
+      "source": "ESPNcricinfo",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1567339.html?ex_cid=OTC-RSS",
+      "image_url": "http://p.imgci.com/db/PICTURES/CMS/420200/420253.jpg",
+      "image_credit": "ESPNcricinfo",
+      "published": "Wed, 16 Dec 2026 18:36:12 GMT"
+    },
+    {
       "id": "290664f24059536b",
       "channel": "war",
       "headline_draft": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
@@ -1412,6 +1424,17 @@
       "published": "Fri, 18 Dec 2026 16:35:00 +0000"
     },
     {
+      "id": "ad-sponsor-slot-open-96",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "96cb5ee92e8dd1a9",
       "channel": "war",
       "headline_draft": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
@@ -1422,17 +1445,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Fri, 18 Dec 2026 15:51:34 +0000"
-    },
-    {
-      "id": "ad-sponsor-slot-open-96",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Your ad here — CTT Media S$120/mo",
-      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
-      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
-      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "0e3a738b252dc847",
@@ -1471,6 +1483,17 @@
       "published": "Fri, 18 Dec 2026 14:16:29 +0000"
     },
     {
+      "id": "ad-house-android-bundle-100",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Android Bundle — $29.99",
+      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
+      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "34b68e6fa68b1637",
       "channel": "war",
       "headline_draft": "From Colombia’s cocaine-dulling gasoline experiment to ITAR-free weapons: 2026 in review",
@@ -1481,17 +1504,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Fri, 18 Dec 2026 14:00:00 +0000"
-    },
-    {
-      "id": "ad-house-android-bundle-100",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Android Bundle — $29.99",
-      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
-      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "5c11716af0d9b61c",
@@ -1530,6 +1542,17 @@
       "published": "Thu, 17 Dec 2026 20:16:26 +0000"
     },
     {
+      "id": "ad-house-everything-bundle-104",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "eb42aa1b10bc007a",
       "channel": "war",
       "headline_draft": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
@@ -1540,17 +1563,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Thu, 17 Dec 2026 20:08:31 +0000"
-    },
-    {
-      "id": "ad-house-everything-bundle-104",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "850f55d9c53e2d61",
@@ -1589,6 +1601,17 @@
       "published": "Thu, 17 Dec 2026 18:01:00 +0000"
     },
     {
+      "id": "ad-house-server-audit-108",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "65fe5a468b57983e",
       "channel": "tech",
       "headline_draft": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
@@ -1599,17 +1622,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Sat, 19 Dec 2026 21:26:42 +0000"
-    },
-    {
-      "id": "ad-house-server-audit-108",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "eea2e5520836a5ec",
@@ -1648,6 +1660,17 @@
       "published": "Sat, 19 Dec 2026 18:00:00 +0000"
     },
     {
+      "id": "ad-sponsor-slot-open-112",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "146442813d8136ec",
       "channel": "tech",
       "headline_draft": "The best gadgets to make traveling easier this holiday season",
@@ -1658,17 +1681,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Sat, 19 Dec 2026 17:23:18 +0000"
-    },
-    {
-      "id": "ad-sponsor-slot-open-112",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Your ad here — CTT Media S$120/mo",
-      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
-      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
-      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "25becf849cd36dac",
@@ -1707,6 +1719,17 @@
       "published": "Fri, 18 Dec 2026 23:43:27 +0000"
     },
     {
+      "id": "ad-house-android-bundle-116",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Android Bundle — $29.99",
+      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
+      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "d8616a9e6f8ca620",
       "channel": "tech",
       "headline_draft": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
@@ -1717,17 +1740,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Fri, 18 Dec 2026 22:30:13 +0000"
-    },
-    {
-      "id": "ad-house-android-bundle-116",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Android Bundle — $29.99",
-      "body": "All SimoesCTT Android apps, paid and ad-free. Signed APKs by email.",
-      "url": "https://buy.stripe.com/8x24gsbuTf8tfsd0nhbbG02?ref=fdroid-android-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/android-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "5600f3c41c060f45",
@@ -1766,6 +1778,17 @@
       "published": "Fri, 18 Dec 2026 19:29:10 +0000"
     },
     {
+      "id": "ad-house-everything-bundle-120",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Everything Bundle — $69.99",
+      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
+      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
+      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "12f0df82160800b3",
       "channel": "tech",
       "headline_draft": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
@@ -1776,17 +1799,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Fri, 18 Dec 2026 17:04:15 +0000"
-    },
-    {
-      "id": "ad-house-everything-bundle-120",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Everything Bundle — $69.99",
-      "body": "Android + Linux Pro software in one bundle. Paid, ad-free, yours.",
-      "url": "https://buy.stripe.com/6oU8wI1UjaSdeo99XRbbG0o?ref=fdroid-everything-bundle",
-      "image_url": "https://simoesctt.github.io/packages/ads/everything-bundle.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "89e5ed66400dbe23",
@@ -1825,6 +1837,17 @@
       "published": "Fri, 18 Dec 2026 01:02:00 +0000"
     },
     {
+      "id": "ad-house-server-audit-124",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Linux Server Audit — S$499",
+      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
+      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
+      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
+      "dismissible": true,
+      "never_full_screen": true
+    },
+    {
       "id": "92a3a67a6a2dcc05",
       "channel": "tech",
       "headline_draft": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
@@ -1835,17 +1858,6 @@
       "image_url": null,
       "image_credit": null,
       "published": "Thu, 17 Dec 2026 22:55:45 +0000"
-    },
-    {
-      "id": "ad-house-server-audit-124",
-      "channel": "ad",
-      "type": "banner_house_ad",
-      "headline": "Linux Server Audit — S$499",
-      "body": "Fixed-price hardening, patch and backup audit. Human approves changes.",
-      "url": "https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05?ref=fdroid-server-audit",
-      "image_url": "https://simoesctt.github.io/packages/ads/server-audit.png",
-      "dismissible": true,
-      "never_full_screen": true
     },
     {
       "id": "35b54e5f8243a43e",
@@ -1882,6 +1894,17 @@
       "image_url": null,
       "image_credit": null,
       "published": "Thu, 17 Dec 2026 20:58:38 +0000"
+    },
+    {
+      "id": "ad-sponsor-slot-open-128",
+      "channel": "ad",
+      "type": "banner_house_ad",
+      "headline": "Your ad here — CTT Media S$120/mo",
+      "body": "Advertise on CTT Wire Football/Cricket/Politics/War hourly news. Flat fee, no tracking.",
+      "url": "https://simoesctt.github.io/packages/ads/ctt-wire/?ref=ctt-media",
+      "image_url": "https://simoesctt.github.io/packages/ads/sponsor-slot.png",
+      "dismissible": true,
+      "never_full_screen": true
     }
   ]
 }
