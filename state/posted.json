@@ -31,7 +31,9 @@
     "https://www.cricinfo.com/ci/content/story/1567729.html": "https://facebook.com/1623752217478541_122099195139590518",
     "https://www.cricinfo.com/ci/content/story/1567738.html": "https://facebook.com/1623752217478541_122099346291590518",
     "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups": "https://facebook.com/1425856537287656_122101244469588505",
-    "https://www.cricinfo.com/ci/content/story/1567723.html": "https://facebook.com/1623752217478541_122099444001590518"
+    "https://www.cricinfo.com/ci/content/story/1567723.html": "https://facebook.com/1623752217478541_122099444001590518",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player": "https://facebook.com/1425856537287656_122101465041588505",
+    "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket": "https://facebook.com/1623752217478541_122099666175590518"
   },
   "posts": [
     {
@@ -266,7 +268,23 @@
       "scheduled_sgt": "2026-12-20 09:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122099444001590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1567723.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-20",
+      "scheduled_sgt": "2026-12-20 15:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122101465041588505",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-20",
+      "scheduled_sgt": "2026-12-20 15:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122099666175590518",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss"
     }
   ],
-  "ad_counter": 26
+  "ad_counter": 28
 }
