@@ -40,7 +40,9 @@
     "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal": "https://facebook.com/1425856537287656_122102234271588505",
     "https://www.cricinfo.com/ci/content/story/1567838.html": "https://facebook.com/1623752217478541_122100513783590518",
     "https://www.cricinfo.com/ci/content/story/1567771.html": "https://facebook.com/1623752217478541_122100638235590518",
-    "https://www.cricinfo.com/ci/content/story/1567875.html": "https://facebook.com/1623752217478541_122100882747590518"
+    "https://www.cricinfo.com/ci/content/story/1567875.html": "https://facebook.com/1623752217478541_122100882747590518",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch": "https://facebook.com/1425856537287656_122103056157588505",
+    "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming": "https://facebook.com/1623752217478541_122101374759590518"
   },
   "posts": [
     {
@@ -347,7 +349,23 @@
       "scheduled_sgt": "2026-12-21 16:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122100882747590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1567875.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-22",
+      "scheduled_sgt": "2026-12-22 01:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122103056157588505",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/football-match-in-benin-halted-after-swarm-of-bees-invades-pitch?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-22",
+      "scheduled_sgt": "2026-12-22 01:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122101374759590518",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming?traffic_source=rss"
     }
   ],
-  "ad_counter": 35
+  "ad_counter": 37
 }
