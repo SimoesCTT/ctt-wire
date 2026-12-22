@@ -47,7 +47,9 @@
     "https://www.cricinfo.com/ci/content/story/1567956.html": "https://facebook.com/1623752217478541_122101653879590518",
     "https://www.cricinfo.com/ci/content/story/1567978.html": "https://facebook.com/1623752217478541_122101914549590518",
     "https://www.channelnewsasia.com/asia/mumbai-slum-dharavi-redevelopment-adani-group-6731736": "https://facebook.com/1425856537287656_122104095465588505",
-    "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": "https://facebook.com/1623752217478541_122102336739590518"
+    "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international": "https://facebook.com/1623752217478541_122102336739590518",
+    "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death": "https://facebook.com/1425856537287656_122104386459588505",
+    "https://www.cricinfo.com/ci/content/story/1568069.html": "https://facebook.com/1623752217478541_122102636949590518"
   },
   "posts": [
     {
@@ -410,7 +412,23 @@
       "scheduled_sgt": "2026-12-22 23:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122102336739590518",
       "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-23",
+      "scheduled_sgt": "2026-12-23 05:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122104386459588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-23",
+      "scheduled_sgt": "2026-12-23 05:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122102636949590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568069.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 42
+  "ad_counter": 44
 }
