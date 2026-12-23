@@ -2,37 +2,37 @@
   {
     "channel": "football",
     "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-24 01:05",
+    "slot_sgt": "2026-12-24 07:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Chelsea’s Cole Palmer has home burgled during Premier League game",
-    "summary_draft": "England forward's house on London's outskirts burgled while playing game against Aston Villa in Premier League.",
+    "headline_draft": "Six killed in South Africa by lightning strike during football match",
+    "summary_draft": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "⚽ Chelsea’s Cole Palmer has home burgled during Premier League game\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122105341959588505"
+    "text": "⚽ Six killed in South Africa by lightning strike during football match\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122105570937588505"
   },
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-24 01:20",
+    "slot_sgt": "2026-12-24 06:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "England cricketer Carse reprimanded over nightclub incident but escapes ban",
-    "summary_draft": "Reprimand follows incident in which fast bowler was handcuffed by police on suspicion of being drunk and disorderly.",
+    "headline_draft": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+    "summary_draft": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🏏 England cricketer Carse reprimanded over nightclub incident but escapes ban\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss",
-    "post_url": "https://facebook.com/1623752217478541_122103592887590518"
+    "text": "🏏 England’s Ollie Robinson named cricket’s world number one Test bowler\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+    "post_url": "https://facebook.com/1623752217478541_122103823467590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-24 01:35",
+    "slot_sgt": "2026-12-24 06:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "South Korean students march on parliament for democracy over judge impeachment",
@@ -46,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-24 00:50",
+    "slot_sgt": "2026-12-24 06:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-    "summary_draft": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
+    "headline_draft": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+    "summary_draft": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
+    "text": "🪖 Russia refuses to compromise ahead of Ukraine Christmas ceasefire\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
   }
 ]

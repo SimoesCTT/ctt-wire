@@ -54,7 +54,9 @@
     "https://www.cricinfo.com/ci/content/story/1568086.html": "https://facebook.com/1623752217478541_122102833791590518",
     "https://www.cricinfo.com/ci/content/story/1568119.html": "https://facebook.com/1623752217478541_122103165843590518",
     "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game": "https://facebook.com/1425856537287656_122105341959588505",
-    "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban": "https://facebook.com/1623752217478541_122103592887590518"
+    "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban": "https://facebook.com/1623752217478541_122103592887590518",
+    "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": "https://facebook.com/1425856537287656_122105570937588505",
+    "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler": "https://facebook.com/1623752217478541_122103823467590518"
   },
   "posts": [
     {
@@ -473,7 +475,23 @@
       "scheduled_sgt": "2026-12-24 01:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122103592887590518",
       "source_url": "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban?traffic_source=rss"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-24",
+      "scheduled_sgt": "2026-12-24 07:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122105570937588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-24",
+      "scheduled_sgt": "2026-12-24 06:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122103823467590518",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss"
     }
   ],
-  "ad_counter": 49
+  "ad_counter": 51
 }
