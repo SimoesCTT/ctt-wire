@@ -60,7 +60,9 @@
     "https://www.cricinfo.com/ci/content/story/1568130.html": "https://facebook.com/1623752217478541_122103971619590518",
     "https://www.cricinfo.com/ci/content/story/1568216.html": "https://facebook.com/1623752217478541_122104348533590518",
     "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026": "https://facebook.com/1425856537287656_122106276975588505",
-    "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": "https://facebook.com/1623752217478541_122104728741590518"
+    "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": "https://facebook.com/1623752217478541_122104728741590518",
+    "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window": "https://facebook.com/1425856537287656_122106486225588505",
+    "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": "https://facebook.com/1623752217478541_122104931457590518"
   },
   "posts": [
     {
@@ -527,7 +529,23 @@
       "scheduled_sgt": "2026-12-25 02:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122104728741590518",
       "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-25",
+      "scheduled_sgt": "2026-12-25 07:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122106486225588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-25",
+      "scheduled_sgt": "2026-12-25 06:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122104931457590518",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
     }
   ],
-  "ad_counter": 55
+  "ad_counter": 57
 }
