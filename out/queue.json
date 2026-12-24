@@ -1,38 +1,23 @@
 [
   {
-    "channel": "football",
-    "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-24 07:05",
-    "status": "scheduled",
-    "needs_rewrite": false,
-    "headline_draft": "Six killed in South Africa by lightning strike during football match",
-    "summary_draft": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-    "image_url": null,
-    "image_credit": null,
-    "text": "⚽ Six killed in South Africa by lightning strike during football match\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122105570937588505"
-  },
-  {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-24 06:20",
+    "slot_sgt": "2026-12-24 11:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-    "summary_draft": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-    "image_url": null,
-    "image_credit": null,
-    "text": "🏏 England’s Ollie Robinson named cricket’s world number one Test bowler\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-    "post_url": "https://facebook.com/1623752217478541_122103823467590518"
+    "headline_draft": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
+    "summary_draft": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
+    "source": "ESPNcricinfo",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427100/427138.jpg",
+    "image_credit": "ESPNcricinfo",
+    "text": "🏏 Robinson savours \"surreal\" No.1 ranking after triumphant Test return\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122103971619590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-24 06:35",
+    "slot_sgt": "2026-12-24 11:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "South Korean students march on parliament for democracy over judge impeachment",
@@ -46,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-24 06:50",
+    "slot_sgt": "2026-12-24 10:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-    "summary_draft": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+    "headline_draft": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+    "summary_draft": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Russia refuses to compromise ahead of Ukraine Christmas ceasefire\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+    "text": "🪖 Zelenskyy condemns Russian strikes ahead of Christmas ceasefire\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
   }
 ]
