@@ -1,23 +1,38 @@
 [
   {
-    "channel": "cricket",
-    "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-24 19:20",
+    "channel": "football",
+    "page": "CTT Wire Football",
+    "slot_sgt": "2026-12-25 02:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Warner joins Rawalpindiz in one-year deal worth USD 400,000",
-    "summary_draft": "Warner played for Karachi Kings in the last two PSL seasons",
-    "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426896.jpg",
-    "image_credit": "ESPNcricinfo",
-    "text": "🏏 Warner joins Rawalpindiz in one-year deal worth USD 400,000\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122104348533590518"
+    "headline_draft": "Man City, Arsenal footballers top list of most matches and minutes in 2026",
+    "summary_draft": "2026 football wrapped: Players with the most minutes, matches sees Rayan Cherki and Gabri top the rankings.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "⚽ Man City, Arsenal footballers top list of most matches and minutes in 2026\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122106276975588505"
+  },
+  {
+    "channel": "cricket",
+    "page": "CTT Wire Cricket",
+    "slot_sgt": "2026-12-25 02:20",
+    "status": "scheduled",
+    "needs_rewrite": false,
+    "headline_draft": "India vs Sri Lanka LIVE: Second T20 cricket international",
+    "summary_draft": "Follow updates with live build-up, including team news and toss coverage, from our text commentary stream.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "🏏 India vs Sri Lanka LIVE: Second T20 cricket international\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international?traffic_source=rss",
+    "post_url": "https://facebook.com/1623752217478541_122104728741590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-24 18:35",
+    "slot_sgt": "2026-12-25 01:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "11 Hong Kong democracy activists cleared to appeal convictions",
@@ -31,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-24 18:50",
+    "slot_sgt": "2026-12-25 01:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-    "summary_draft": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+    "headline_draft": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+    "summary_draft": "The 48-hour Christmas pause began hours after Russian attacks killed at least 20 people across Ukraine.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+    "text": "🪖 Russia-Ukraine ceasefire begins. History suggests these deals rarely hold\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
   }
 ]
