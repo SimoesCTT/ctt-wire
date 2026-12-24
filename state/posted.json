@@ -57,7 +57,8 @@
     "https://www.aljazeera.com/sports/2026/12/23/england-cricketer-carse-reprimanded-over-nightclub-incident-but-escapes-ban": "https://facebook.com/1623752217478541_122103592887590518",
     "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match": "https://facebook.com/1425856537287656_122105570937588505",
     "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler": "https://facebook.com/1623752217478541_122103823467590518",
-    "https://www.cricinfo.com/ci/content/story/1568130.html": "https://facebook.com/1623752217478541_122103971619590518"
+    "https://www.cricinfo.com/ci/content/story/1568130.html": "https://facebook.com/1623752217478541_122103971619590518",
+    "https://www.cricinfo.com/ci/content/story/1568216.html": "https://facebook.com/1623752217478541_122104348533590518"
   },
   "posts": [
     {
@@ -500,7 +501,15 @@
       "scheduled_sgt": "2026-12-24 11:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122103971619590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-24",
+      "scheduled_sgt": "2026-12-24 19:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122104348533590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 52
+  "ad_counter": 53
 }

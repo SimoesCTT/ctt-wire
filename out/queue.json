@@ -2,44 +2,44 @@
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-24 11:20",
+    "slot_sgt": "2026-12-24 19:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Robinson savours \"surreal\" No.1 ranking after triumphant Test return",
-    "summary_draft": "Bowler's commitment to greater fitness has reaped rewards but he hasn't upped his pace",
+    "headline_draft": "Warner joins Rawalpindiz in one-year deal worth USD 400,000",
+    "summary_draft": "Warner played for Karachi Kings in the last two PSL seasons",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427100/427138.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426896.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Robinson savours \"surreal\" No.1 ranking after triumphant Test return\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568130.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122103971619590518"
+    "text": "🏏 Warner joins Rawalpindiz in one-year deal worth USD 400,000\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568216.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122104348533590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-24 11:35",
+    "slot_sgt": "2026-12-24 18:35",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "South Korean students march on parliament for democracy over judge impeachment",
-    "summary_draft": "An estimated 5,000 members, according to organisers, converged in the college neighbourhood of Sinchon before marching across the Han River to parliament in a peaceful protest rally.",
+    "headline_draft": "11 Hong Kong democracy activists cleared to appeal convictions",
+    "summary_draft": "The 11 were among 45 opposition figures jailed in 2024 for organising an unofficial primary election that authorities labelled a subversive plot.",
     "source": "CNA Asia",
-    "source_url": "https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321",
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--267Ij5TV--/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/South_Korea_Protest_44667.jpg?itok=RVAexwBk",
+    "source_url": "https://www.channelnewsasia.com/east-asia/hong-kong-democracy-activists-cleared-appeal-convictions-6735381",
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--tTcwrlFj--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/12/24/afp-20210302-9436pp-v1-highres-hongkongchinapolitics.jpg?itok=sotkdi9S",
     "image_credit": "CNA Asia",
-    "text": "🏛️ South Korean students march on parliament for democracy over judge impeachment\n\nVia CNA Asia. Full story: https://www.channelnewsasia.com/east-asia/south-korean-students-march-parliament-democracy-over-judge-impeachment-6734321"
+    "text": "🏛️ 11 Hong Kong democracy activists cleared to appeal convictions\n\nVia CNA Asia. Full story: https://www.channelnewsasia.com/east-asia/hong-kong-democracy-activists-cleared-appeal-convictions-6735381"
   },
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-24 10:50",
+    "slot_sgt": "2026-12-24 18:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-    "summary_draft": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+    "headline_draft": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "summary_draft": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Zelenskyy condemns Russian strikes ahead of Christmas ceasefire\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
+    "text": "🪖 Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
   }
 ]
