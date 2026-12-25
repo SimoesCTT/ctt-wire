@@ -62,7 +62,8 @@
     "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026": "https://facebook.com/1425856537287656_122106276975588505",
     "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international": "https://facebook.com/1623752217478541_122104728741590518",
     "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window": "https://facebook.com/1425856537287656_122106486225588505",
-    "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": "https://facebook.com/1623752217478541_122104931457590518"
+    "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": "https://facebook.com/1623752217478541_122104931457590518",
+    "https://www.cricinfo.com/ci/content/story/1568204.html": "https://facebook.com/1623752217478541_122105067411590518"
   },
   "posts": [
     {
@@ -545,7 +546,15 @@
       "scheduled_sgt": "2026-12-25 06:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122104931457590518",
       "source_url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-25",
+      "scheduled_sgt": "2026-12-25 11:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122105067411590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568204.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 57
+  "ad_counter": 58
 }
