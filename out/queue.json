@@ -2,22 +2,22 @@
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-26 02:20",
+    "slot_sgt": "2026-12-26 07:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
-    "summary_draft": "The Karnataka allrounder hit five sixes in an over to score a 53-ball hundred against Tripura",
+    "headline_draft": "South Africa bank on T20I pedigree to challenge strong India",
+    "summary_draft": "South Africa have had ample T20I success this year and will be challenged by India, who have excelled under Mandhana",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426600/426601.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426600/426686.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Shreyanka Patil scores the most runs in an over in women's List-A cricket\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122105854467590518"
+    "text": "🏏 South Africa bank on T20I pedigree to challenge strong India\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568301.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122106073899590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-26 02:35",
+    "slot_sgt": "2026-12-26 07:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "11 Hong Kong democracy activists cleared to appeal convictions",
@@ -31,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-26 02:50",
+    "slot_sgt": "2026-12-26 07:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Russia says ceasefire holding as both sides report thousands of violations",
-    "summary_draft": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+    "headline_draft": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+    "summary_draft": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Russia says ceasefire holding as both sides report thousands of violations\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
+    "text": "🪖 Ukrainians fear renewed attacks as Christmas ceasefire ends\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
   }
 ]
