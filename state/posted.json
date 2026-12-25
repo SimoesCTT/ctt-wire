@@ -64,7 +64,8 @@
     "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window": "https://facebook.com/1425856537287656_122106486225588505",
     "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0": "https://facebook.com/1623752217478541_122104931457590518",
     "https://www.cricinfo.com/ci/content/story/1568204.html": "https://facebook.com/1623752217478541_122105067411590518",
-    "https://www.cricinfo.com/ci/content/story/1568062.html": "https://facebook.com/1623752217478541_122105489583590518"
+    "https://www.cricinfo.com/ci/content/story/1568062.html": "https://facebook.com/1623752217478541_122105489583590518",
+    "https://www.cricinfo.com/ci/content/story/1568323.html": "https://facebook.com/1623752217478541_122105854467590518"
   },
   "posts": [
     {
@@ -563,7 +564,15 @@
       "scheduled_sgt": "2026-12-25 19:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122105489583590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568062.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-26",
+      "scheduled_sgt": "2026-12-26 02:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122105854467590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568323.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 59
+  "ad_counter": 60
 }
