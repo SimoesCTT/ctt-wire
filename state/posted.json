@@ -69,7 +69,9 @@
     "https://www.cricinfo.com/ci/content/story/1568301.html": "https://facebook.com/1623752217478541_122106073899590518",
     "https://www.cricinfo.com/ci/content/story/1568334.html": "https://facebook.com/1623752217478541_122106241413590518",
     "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction": "https://facebook.com/1425856537287656_122107613745588505",
-    "https://www.cricinfo.com/ci/content/story/1568350.html": "https://facebook.com/1623752217478541_122106595023590518"
+    "https://www.cricinfo.com/ci/content/story/1568350.html": "https://facebook.com/1623752217478541_122106595023590518",
+    "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans": "https://facebook.com/1425856537287656_122107777749588505",
+    "https://www.cricinfo.com/ci/content/story/1568396.html": "https://facebook.com/1623752217478541_122106982323590518"
   },
   "posts": [
     {
@@ -608,7 +610,23 @@
       "scheduled_sgt": "2026-12-26 18:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122106595023590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568350.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-27",
+      "scheduled_sgt": "2026-12-27 01:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122107777749588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-27",
+      "scheduled_sgt": "2026-12-27 01:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122106982323590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 64
+  "ad_counter": 66
 }
