@@ -1,38 +1,23 @@
 [
   {
-    "channel": "football",
-    "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-27 01:05",
-    "status": "scheduled",
-    "needs_rewrite": false,
-    "headline_draft": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-    "summary_draft": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-    "image_url": null,
-    "image_credit": null,
-    "text": "⚽ PSL’s overseas spending spree driven by market reality, says Sultans owner\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122107777749588505"
-  },
-  {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-27 01:20",
+    "slot_sgt": "2026-12-27 05:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
-    "summary_draft": "Mandhana said India wanted to prepare for Champions Trophy and opted to chase against South Africa",
+    "headline_draft": "Shafali Verma, Richa Ghosh power India to 1-0",
+    "summary_draft": "Earlier, Renuka Singh picked up two wickets to help restrict South Africa to 157 for 9",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427200/427242.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427200/427247.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122106982323590518"
+    "text": "🏏 Shafali Verma, Richa Ghosh power India to 1-0\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122107126119590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-27 00:35",
+    "slot_sgt": "2026-12-27 05:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
@@ -46,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-27 00:50",
+    "slot_sgt": "2026-12-27 05:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+    "headline_draft": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
     "summary_draft": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
     "source": "Al Jazeera",
     "source_url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Israeli attacks on Gaza kill at least four Palestinians, wound girl\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
+    "text": "🪖 Israeli attacks on Gaza kill at least 11 Palestinians, including child\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
   }
 ]

@@ -71,7 +71,8 @@
     "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction": "https://facebook.com/1425856537287656_122107613745588505",
     "https://www.cricinfo.com/ci/content/story/1568350.html": "https://facebook.com/1623752217478541_122106595023590518",
     "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans": "https://facebook.com/1425856537287656_122107777749588505",
-    "https://www.cricinfo.com/ci/content/story/1568396.html": "https://facebook.com/1623752217478541_122106982323590518"
+    "https://www.cricinfo.com/ci/content/story/1568396.html": "https://facebook.com/1623752217478541_122106982323590518",
+    "https://www.cricinfo.com/ci/content/story/1568405.html": "https://facebook.com/1623752217478541_122107126119590518"
   },
   "posts": [
     {
@@ -626,7 +627,15 @@
       "scheduled_sgt": "2026-12-27 01:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122106982323590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568396.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-27",
+      "scheduled_sgt": "2026-12-27 05:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122107126119590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568405.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 66
+  "ad_counter": 67
 }
