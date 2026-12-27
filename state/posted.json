@@ -75,7 +75,9 @@
     "https://www.cricinfo.com/ci/content/story/1568405.html": "https://facebook.com/1623752217478541_122107126119590518",
     "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets": "https://facebook.com/1425856537287656_122107890207588505",
     "https://www.cricinfo.com/ci/content/story/1568414.html": "https://facebook.com/1623752217478541_122107172529590518",
-    "https://www.cricinfo.com/ci/content/story/1568431.html": "https://facebook.com/1623752217478541_122107303617590518"
+    "https://www.cricinfo.com/ci/content/story/1568431.html": "https://facebook.com/1623752217478541_122107303617590518",
+    "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": "https://facebook.com/1425856537287656_122108128023588505",
+    "https://www.cricinfo.com/ci/content/story/1568522.html": "https://facebook.com/1623752217478541_122107482951590518"
   },
   "posts": [
     {
@@ -662,7 +664,23 @@
       "scheduled_sgt": "2026-12-27 15:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122107303617590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-27",
+      "scheduled_sgt": "2026-12-27 23:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122108128023588505",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-27",
+      "scheduled_sgt": "2026-12-27 23:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122107482951590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568522.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 70
+  "ad_counter": 72
 }
