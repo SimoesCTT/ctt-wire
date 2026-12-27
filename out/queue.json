@@ -2,37 +2,37 @@
   {
     "channel": "football",
     "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-28 04:05",
+    "slot_sgt": "2026-12-28 08:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-    "summary_draft": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+    "headline_draft": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+    "summary_draft": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "⚽ Manchester United beat Nottingham Forest 2-0 to move out of relegation zone\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122108215719588505"
+    "text": "⚽ Arsenal draw at relegation-threated Crystal Palace as Disasi levels late\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122108264061588505"
   },
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-28 04:20",
+    "slot_sgt": "2026-12-28 08:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "'A rollercoaster ride' - Iyer on first year as full-time T20I captain",
-    "summary_draft": "Ishan Kishan, who was named the Player of the Series, finished with the most runs in T20Is this year",
+    "headline_draft": "Green and Sams produce starring all-round roles in Sydney Thunder victory",
+    "summary_draft": "The home side made the key decision to retire Cameron Bancroft and it proved a masterstroke as they produced a late surge of runs",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427300/427346.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427300/427318.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 'A rollercoaster ride' - Iyer on first year as full-time T20I captain\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122107579875590518"
+    "text": "🏏 Green and Sams produce starring all-round roles in Sydney Thunder victory\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122107639563590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-28 04:35",
+    "slot_sgt": "2026-12-28 08:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
@@ -46,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-28 04:50",
+    "slot_sgt": "2026-12-28 08:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Tracking the US warship spotted off Cuba",
-    "summary_draft": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+    "headline_draft": "Five videos, and video programs, of note: 2026 in review",
+    "summary_draft": "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Tracking the US warship spotted off Cuba\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss"
+    "text": "🪖 Five videos, and video programs, of note: 2026 in review\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/"
   }
 ]

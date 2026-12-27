@@ -79,7 +79,9 @@
     "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league": "https://facebook.com/1425856537287656_122108128023588505",
     "https://www.cricinfo.com/ci/content/story/1568522.html": "https://facebook.com/1623752217478541_122107482951590518",
     "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone": "https://facebook.com/1425856537287656_122108215719588505",
-    "https://www.cricinfo.com/ci/content/story/1568575.html": "https://facebook.com/1623752217478541_122107579875590518"
+    "https://www.cricinfo.com/ci/content/story/1568575.html": "https://facebook.com/1623752217478541_122107579875590518",
+    "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late": "https://facebook.com/1425856537287656_122108264061588505",
+    "https://www.cricinfo.com/ci/content/story/1568582.html": "https://facebook.com/1623752217478541_122107639563590518"
   },
   "posts": [
     {
@@ -698,7 +700,23 @@
       "scheduled_sgt": "2026-12-28 04:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122107579875590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568575.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-28",
+      "scheduled_sgt": "2026-12-28 08:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122108264061588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-28",
+      "scheduled_sgt": "2026-12-28 08:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122107639563590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568582.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 74
+  "ad_counter": 76
 }
