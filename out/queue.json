@@ -1,38 +1,23 @@
 [
   {
-    "channel": "football",
-    "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-27 09:05",
-    "status": "scheduled",
-    "needs_rewrite": false,
-    "headline_draft": "Who are Manchester United’s top five January transfer window targets?",
-    "summary_draft": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-    "image_url": null,
-    "image_credit": null,
-    "text": "⚽ Who are Manchester United’s top five January transfer window targets?\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122107890207588505"
-  },
-  {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-27 09:20",
+    "slot_sgt": "2026-12-27 15:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Chohan to undergo surgery after SCG outfield collision",
-    "summary_draft": "The legspinner suffered a facial fracture after the sickening incident with Lachlan Shaw against Brisbane Heat",
+    "headline_draft": "Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu",
+    "summary_draft": "C Andre Siddarth will lead Tamil Nadu in the absence of B Sai Sudharsan, who hurt his back during the last round of Vijay Hazare Trophy games",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427200/427223.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/416500/416542.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Chohan to undergo surgery after SCG outfield collision\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568414.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122107172529590518"
+    "text": "🏏 Vijay Hazare Trophy: Injured Sai Sudharsan to miss last two league games for Tamil Nadu\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568431.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122107303617590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-27 09:35",
+    "slot_sgt": "2026-12-27 15:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
@@ -46,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-27 09:50",
+    "slot_sgt": "2026-12-27 15:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Five videos, and video programs, of note: 2026 in review",
-    "summary_draft": "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.",
-    "source": "Breaking Defense",
-    "source_url": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
+    "headline_draft": "Israel releases footage of deadly airstrike in southern Syria",
+    "summary_draft": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Five videos, and video programs, of note: 2026 in review\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/"
+    "text": "🪖 Israel releases footage of deadly airstrike in southern Syria\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
   }
 ]
