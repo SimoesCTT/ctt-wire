@@ -2,44 +2,44 @@
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-28 15:20",
+    "slot_sgt": "2026-12-29 01:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Blundell and Mitchell hit fifties to take New Zealand into the lead",
-    "summary_draft": "Daryl Mitchell and Tom Blundell made sure New Zealand didn't lose a wicket in the second session on day three, adding 85 runs together",
+    "headline_draft": "Bedingham stars with 182 as South Africa seize command of Centurion Test",
+    "summary_draft": "England bowlers made to toil with more in store on fourth morning, as record run-chase beckons",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427300/427359.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427300/427397.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Blundell and Mitchell hit fifties to take New Zealand into the lead\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122107771905590518"
+    "text": "🏏 Bedingham stars with 182 as South Africa seize command of Centurion Test\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122108039589590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-28 14:35",
+    "slot_sgt": "2026-12-29 01:35",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile",
-    "summary_draft": "Hasina said she would not be deterred by a death warrant, but the government has dismissed her plan as political theatre.",
+    "headline_draft": "Putrajaya exploring monthly RTS Link travel passes for Malaysian daily commuters: Transport minister",
+    "summary_draft": "Malaysia’s Transport Ministry is preparing a Cabinet paper on the proposed mechanism for the passes following public feedback over the recently announced fares for the Johor Bahru–Singapore Rapid Transit System (RTS) Link, said Anthony Loke.",
     "source": "CNA Asia",
-    "source_url": "https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521",
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--ObvPxJf7--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/one-cms/core/2026-12-26T150148Z_2_LYNXMPEMBP05K_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=GLCVxMK1",
+    "source_url": "https://www.channelnewsasia.com/asia/malaysia-rts-link-concession-travel-pass-anthony-loke-6739271",
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--YeYg86GQ--/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/c_fill,g_auto,h_468,w_830/v1/mediacorp/cna/image/2026/08/18/dsc_7835_copy.jpg?itok=QjOU1THS",
     "image_credit": "CNA Asia",
-    "text": "🏛️ Thousands protest in Bangladesh as ousted former Prime Minister Hasina plans return from exile\n\nVia CNA Asia. Full story: https://www.channelnewsasia.com/asia/bangladesh-protest-thousands-hasina-returns-exile-6737521"
+    "text": "🏛️ Putrajaya exploring monthly RTS Link travel passes for Malaysian daily commuters: Transport minister\n\nVia CNA Asia. Full story: https://www.channelnewsasia.com/asia/malaysia-rts-link-concession-travel-pass-anthony-loke-6739271"
   },
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-28 14:50",
+    "slot_sgt": "2026-12-29 01:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Five videos, and video programs, of note: 2026 in review",
-    "summary_draft": "With almost 150 editorial videos produced in 2026, it’s hard to pick favorites.",
-    "source": "Breaking Defense",
-    "source_url": "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/",
+    "headline_draft": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "summary_draft": "Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Five videos, and video programs, of note: 2026 in review\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/"
+    "text": "🪖 Death toll in Israel’s genocidal war on Gaza rises to 75,000\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss"
   }
 ]

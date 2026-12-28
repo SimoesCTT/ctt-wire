@@ -82,7 +82,8 @@
     "https://www.cricinfo.com/ci/content/story/1568575.html": "https://facebook.com/1623752217478541_122107579875590518",
     "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late": "https://facebook.com/1425856537287656_122108264061588505",
     "https://www.cricinfo.com/ci/content/story/1568582.html": "https://facebook.com/1623752217478541_122107639563590518",
-    "https://www.cricinfo.com/ci/content/story/1568596.html": "https://facebook.com/1623752217478541_122107771905590518"
+    "https://www.cricinfo.com/ci/content/story/1568596.html": "https://facebook.com/1623752217478541_122107771905590518",
+    "https://www.cricinfo.com/ci/content/story/1568645.html": "https://facebook.com/1623752217478541_122108039589590518"
   },
   "posts": [
     {
@@ -725,7 +726,15 @@
       "scheduled_sgt": "2026-12-28 15:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122107771905590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568596.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-29",
+      "scheduled_sgt": "2026-12-29 01:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122108039589590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 77
+  "ad_counter": 78
 }
