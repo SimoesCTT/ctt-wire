@@ -86,7 +86,9 @@
     "https://www.cricinfo.com/ci/content/story/1568645.html": "https://facebook.com/1623752217478541_122108039589590518",
     "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window": "https://facebook.com/1425856537287656_122108694627588505",
     "https://www.cricinfo.com/ci/content/story/1568698.html": "https://facebook.com/1623752217478541_122108181033590518",
-    "https://www.cricinfo.com/ci/content/story/1568707.html": "https://facebook.com/1623752217478541_122108288529590518"
+    "https://www.cricinfo.com/ci/content/story/1568707.html": "https://facebook.com/1623752217478541_122108288529590518",
+    "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form": "https://facebook.com/1425856537287656_122108944407588505",
+    "https://www.cricinfo.com/ci/content/story/1568794.html": "https://facebook.com/1623752217478541_122108473947590518"
   },
   "posts": [
     {
@@ -761,7 +763,23 @@
       "scheduled_sgt": "2026-12-29 17:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122108288529590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-30",
+      "scheduled_sgt": "2026-12-30 02:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122108944407588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-30",
+      "scheduled_sgt": "2026-12-30 02:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122108473947590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568794.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 81
+  "ad_counter": 83
 }
