@@ -1,23 +1,38 @@
 [
   {
-    "channel": "cricket",
-    "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-29 01:20",
+    "channel": "football",
+    "page": "CTT Wire Football",
+    "slot_sgt": "2026-12-29 10:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Bedingham stars with 182 as South Africa seize command of Centurion Test",
-    "summary_draft": "England bowlers made to toil with more in store on fourth morning, as record run-chase beckons",
+    "headline_draft": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+    "summary_draft": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+    "image_url": null,
+    "image_credit": null,
+    "text": "⚽ Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122108694627588505"
+  },
+  {
+    "channel": "cricket",
+    "page": "CTT Wire Cricket",
+    "slot_sgt": "2026-12-29 09:20",
+    "status": "scheduled",
+    "needs_rewrite": false,
+    "headline_draft": "Green impresses to wrap up New Zealand, but visitors lead by 146",
+    "summary_draft": "Tom Blundell could only add one run to his overnight century as Australia took three wickets inside an hour",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427300/427397.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427400/427419.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Bedingham stars with 182 as South Africa seize command of Centurion Test\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568645.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122108039589590518"
+    "text": "🏏 Green impresses to wrap up New Zealand, but visitors lead by 146\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568698.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122108181033590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-29 01:35",
+    "slot_sgt": "2026-12-29 09:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Putrajaya exploring monthly RTS Link travel passes for Malaysian daily commuters: Transport minister",
@@ -31,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-29 01:50",
+    "slot_sgt": "2026-12-29 09:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-    "summary_draft": "Israel continues to attack the strip despite the 'ceasefire' as fuel shortages shut off generators at two hospitals.",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "headline_draft": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
+    "summary_draft": "Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Death toll in Israel’s genocidal war on Gaza rises to 75,000\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss"
+    "text": "🪖 Army leadership changes, autonomous warfare and the XM30: 2027 preview\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/"
   }
 ]
