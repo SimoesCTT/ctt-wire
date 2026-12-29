@@ -88,7 +88,8 @@
     "https://www.cricinfo.com/ci/content/story/1568698.html": "https://facebook.com/1623752217478541_122108181033590518",
     "https://www.cricinfo.com/ci/content/story/1568707.html": "https://facebook.com/1623752217478541_122108288529590518",
     "https://www.aljazeera.com/sports/2026/12/29/aston-villa-liverpool-premier-league-predictions-teams-form": "https://facebook.com/1425856537287656_122108944407588505",
-    "https://www.cricinfo.com/ci/content/story/1568794.html": "https://facebook.com/1623752217478541_122108473947590518"
+    "https://www.cricinfo.com/ci/content/story/1568794.html": "https://facebook.com/1623752217478541_122108473947590518",
+    "https://www.cricinfo.com/ci/content/story/1568807.html": "https://facebook.com/1623752217478541_122108556189590518"
   },
   "posts": [
     {
@@ -779,7 +780,15 @@
       "scheduled_sgt": "2026-12-30 02:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122108473947590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568794.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-30",
+      "scheduled_sgt": "2026-12-30 07:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122108556189590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568807.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 83
+  "ad_counter": 84
 }
