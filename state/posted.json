@@ -91,7 +91,9 @@
     "https://www.cricinfo.com/ci/content/story/1568794.html": "https://facebook.com/1623752217478541_122108473947590518",
     "https://www.cricinfo.com/ci/content/story/1568807.html": "https://facebook.com/1623752217478541_122108556189590518",
     "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs": "https://facebook.com/1425856537287656_122109070221588505",
-    "https://www.cricinfo.com/ci/content/story/1568814.html": "https://facebook.com/1623752217478541_122108610507590518"
+    "https://www.cricinfo.com/ci/content/story/1568814.html": "https://facebook.com/1623752217478541_122108610507590518",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu": "https://facebook.com/1425856537287656_122109176931588505",
+    "https://www.cricinfo.com/ci/content/story/1568865.html": "https://facebook.com/1623752217478541_122108765937590518"
   },
   "posts": [
     {
@@ -806,7 +808,23 @@
       "scheduled_sgt": "2026-12-30 12:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122108610507590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-30",
+      "scheduled_sgt": "2026-12-30 20:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122109176931588505",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-30",
+      "scheduled_sgt": "2026-12-30 20:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122108765937590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 86
+  "ad_counter": 88
 }

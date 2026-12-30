@@ -2,37 +2,37 @@
   {
     "channel": "football",
     "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-30 12:05",
+    "slot_sgt": "2026-12-30 20:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Manchester City draw at Everton to stumble in Premier League title race",
-    "summary_draft": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+    "headline_draft": "Fan violence halts football game in Mogadishu",
+    "summary_draft": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "⚽ Manchester City draw at Everton to stumble in Premier League title race\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122109070221588505"
+    "text": "⚽ Fan violence halts football game in Mogadishu\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122109176931588505"
   },
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-30 12:20",
+    "slot_sgt": "2026-12-30 20:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Smith gets Smith as New Zealand chip away, Australia edge lead to 177",
-    "summary_draft": "The visitors chiseled out three wickets on the final with all results still on the table at the MCG",
+    "headline_draft": "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
+    "summary_draft": "Can Nortje go back-to-back-to-back and play in Cape Town? \"I'm feeling good,\" he said",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427400/427490.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/426800/426816.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Smith gets Smith as New Zealand chip away, Australia edge lead to 177\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568814.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122108610507590518"
+    "text": "🏏 'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1568865.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122108765937590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-30 12:35",
+    "slot_sgt": "2026-12-30 20:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
@@ -46,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-30 11:50",
+    "slot_sgt": "2026-12-30 20:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "When the Army’s Next Generation C2 will go big: 2027 preview",
-    "summary_draft": "The Army will be looking to baseline more units as it begins to scale NGC2 across I Corps.",
-    "source": "Breaking Defense",
-    "source_url": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
+    "headline_draft": "Russian attacks on Ukraine kill at least one, trap miners underground",
+    "summary_draft": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+    "source": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 When the Army’s Next Generation C2 will go big: 2027 preview\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/"
+    "text": "🪖 Russian attacks on Ukraine kill at least one, trap miners underground\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
   }
 ]
