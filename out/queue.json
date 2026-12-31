@@ -2,37 +2,37 @@
   {
     "channel": "football",
     "page": "CTT Wire Football",
-    "slot_sgt": "2026-12-31 17:05",
+    "slot_sgt": "2027-01-01 01:05",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-    "summary_draft": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
+    "headline_draft": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+    "summary_draft": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
     "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+    "source_url": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
     "image_url": null,
     "image_credit": null,
-    "text": "⚽ Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-    "post_url": "https://facebook.com/1425856537287656_122109457473588505"
+    "text": "⚽ Turkish football fans set to unite at New Year’s march for Gaza in Istanbul\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+    "post_url": "https://facebook.com/1425856537287656_122109595599588505"
   },
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2026-12-31 16:20",
+    "slot_sgt": "2027-01-01 01:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Sir Kane Williamson: Former NZ captain set to receive knighthood",
-    "summary_draft": "He becomes the second New Zealand cricketer to receive a knighthood, after Richard Hadlee",
+    "headline_draft": "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics",
+    "summary_draft": "The sixth and final place will be decided at the Olympic qualifiers in 2028",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/417700/417722.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/368600/368636.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Sir Kane Williamson: Former NZ captain set to receive knighthood\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122109123783590518"
+    "text": "🏏 India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122109295155590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2026-12-31 16:35",
+    "slot_sgt": "2027-01-01 00:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9",
@@ -46,15 +46,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2026-12-31 16:50",
+    "slot_sgt": "2027-01-01 00:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-    "summary_draft": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss",
+    "headline_draft": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
+    "summary_draft": "Space Force leaders would be wise to buckle up, as next year is going to be a bumpy ride.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 Russia-Ukraine brief ceasefire takes effect after prisoner swap\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
+    "text": "🪖 Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview/"
   }
 ]
