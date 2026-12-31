@@ -101,7 +101,8 @@
     "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026": "https://facebook.com/1425856537287656_122109457473588505",
     "https://www.cricinfo.com/ci/content/story/1569770.html": "https://facebook.com/1623752217478541_122109123783590518",
     "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul": "https://facebook.com/1425856537287656_122109595599588505",
-    "https://www.cricinfo.com/ci/content/story/1569916.html": "https://facebook.com/1623752217478541_122109295155590518"
+    "https://www.cricinfo.com/ci/content/story/1569916.html": "https://facebook.com/1623752217478541_122109295155590518",
+    "https://www.cricinfo.com/ci/content/story/1569958.html": "https://facebook.com/1623752217478541_122109391017590518"
   },
   "posts": [
     {
@@ -896,7 +897,15 @@
       "scheduled_sgt": "2027-01-01 01:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122109295155590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1569916.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2027-01-01",
+      "scheduled_sgt": "2027-01-01 07:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122109391017590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1569958.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 96
+  "ad_counter": 97
 }
