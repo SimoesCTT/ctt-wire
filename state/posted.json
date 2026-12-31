@@ -97,7 +97,9 @@
     "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league": "https://facebook.com/1425856537287656_122109314319588505",
     "https://www.cricinfo.com/ci/content/story/1568974.html": "https://facebook.com/1623752217478541_122108971689590518",
     "https://www.channelnewsasia.com/business/spains-football-federation-says-it-suffered-cyberattack-6743701": "https://facebook.com/1425856537287656_122109376809588505",
-    "https://www.cricinfo.com/ci/content/story/1568883.html": "https://facebook.com/1623752217478541_122109034407590518"
+    "https://www.cricinfo.com/ci/content/story/1568883.html": "https://facebook.com/1623752217478541_122109034407590518",
+    "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026": "https://facebook.com/1425856537287656_122109457473588505",
+    "https://www.cricinfo.com/ci/content/story/1569770.html": "https://facebook.com/1623752217478541_122109123783590518"
   },
   "posts": [
     {
@@ -860,7 +862,23 @@
       "scheduled_sgt": "2026-12-31 09:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122109034407590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1568883.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2026-12-31",
+      "scheduled_sgt": "2026-12-31 17:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122109457473588505",
+      "source_url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2026-12-31",
+      "scheduled_sgt": "2026-12-31 16:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122109123783590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1569770.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 92
+  "ad_counter": 94
 }
