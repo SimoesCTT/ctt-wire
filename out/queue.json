@@ -2,22 +2,22 @@
   {
     "channel": "cricket",
     "page": "CTT Wire Cricket",
-    "slot_sgt": "2027-01-01 12:20",
+    "slot_sgt": "2027-01-01 21:20",
     "status": "scheduled",
     "needs_rewrite": false,
-    "headline_draft": "Starc wants more Test cricket but might quit ODIs after 2027 World Cup",
-    "summary_draft": "\"If I get to the World Cup, I don't expect to be playing white-ball cricket past it,\" Mitchell Starc says as he goes through the grind to make Australia's XI for the final Test against New Zealand",
+    "headline_draft": "Ashley de Silva steps down as SLC CEO after 14 years",
+    "summary_draft": "Chinthaka Edirimanne has been named acting CEO amid sweeping governance reforms",
     "source": "ESPNcricinfo",
-    "source_url": "https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS",
-    "image_url": "http://p.imgci.com/db/PICTURES/CMS/427500/427538.jpg",
+    "source_url": "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS",
+    "image_url": "http://p.imgci.com/db/PICTURES/CMS/330900/330912.jpg",
     "image_credit": "ESPNcricinfo",
-    "text": "🏏 Starc wants more Test cricket but might quit ODIs after 2027 World Cup\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1569990.html?ex_cid=OTC-RSS",
-    "post_url": "https://facebook.com/1623752217478541_122109454605590518"
+    "text": "🏏 Ashley de Silva steps down as SLC CEO after 14 years\n\nVia ESPNcricinfo. Full story: https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS",
+    "post_url": "https://facebook.com/1623752217478541_122109611241590518"
   },
   {
     "channel": "politics",
     "page": "CTT Wire Politics",
-    "slot_sgt": "2027-01-01 12:35",
+    "slot_sgt": "2027-01-01 21:35",
     "status": "queued",
     "needs_rewrite": false,
     "headline_draft": "Malaysia’s UMNO defers decision on Cabinet positions offered by PM Anwar to Jan 9",
@@ -31,15 +31,15 @@
   {
     "channel": "war",
     "page": "CTT Wire War",
-    "slot_sgt": "2027-01-01 12:50",
+    "slot_sgt": "2027-01-01 21:50",
     "status": "queued",
     "needs_rewrite": false,
-    "headline_draft": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
-    "summary_draft": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-    "source": "Al Jazeera",
-    "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "headline_draft": "Democrats take the defense budget reins: 2027 preview",
+    "summary_draft": "Democrats exceeded expectations in the 2026 midterms. Now they have to prove they can govern.",
+    "source": "Breaking Defense",
+    "source_url": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/",
     "image_url": null,
     "image_credit": null,
-    "text": "🪖 UN condemns drone strike that killed Al Jazeera cameraman in Sudan\n\nVia Al Jazeera. Full story: https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+    "text": "🪖 Democrats take the defense budget reins: 2027 preview\n\nVia Breaking Defense. Full story: https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/"
   }
 ]
