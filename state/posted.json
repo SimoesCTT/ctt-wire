@@ -104,7 +104,8 @@
     "https://www.cricinfo.com/ci/content/story/1569916.html": "https://facebook.com/1623752217478541_122109295155590518",
     "https://www.cricinfo.com/ci/content/story/1569958.html": "https://facebook.com/1623752217478541_122109391017590518",
     "https://www.cricinfo.com/ci/content/story/1569990.html": "https://facebook.com/1623752217478541_122109454605590518",
-    "https://www.cricinfo.com/ci/content/story/1570029.html": "https://facebook.com/1623752217478541_122109611241590518"
+    "https://www.cricinfo.com/ci/content/story/1570029.html": "https://facebook.com/1623752217478541_122109611241590518",
+    "https://www.cricinfo.com/ci/content/story/1570034.html": "https://facebook.com/1623752217478541_122109786321590518"
   },
   "posts": [
     {
@@ -923,7 +924,15 @@
       "scheduled_sgt": "2027-01-01 21:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122109611241590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1570029.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2027-01-02",
+      "scheduled_sgt": "2027-01-02 05:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122109786321590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1570034.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 99
+  "ad_counter": 100
 }
