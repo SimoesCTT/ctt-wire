@@ -106,7 +106,9 @@
     "https://www.cricinfo.com/ci/content/story/1569990.html": "https://facebook.com/1623752217478541_122109454605590518",
     "https://www.cricinfo.com/ci/content/story/1570029.html": "https://facebook.com/1623752217478541_122109611241590518",
     "https://www.cricinfo.com/ci/content/story/1570034.html": "https://facebook.com/1623752217478541_122109786321590518",
-    "https://www.cricinfo.com/ci/content/story/1570036.html": "https://facebook.com/1623752217478541_122109846393590518"
+    "https://www.cricinfo.com/ci/content/story/1570036.html": "https://facebook.com/1623752217478541_122109846393590518",
+    "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates": "https://facebook.com/1425856537287656_122110084551588505",
+    "https://www.cricinfo.com/ci/content/story/1570054.html": "https://facebook.com/1623752217478541_122110018977590518"
   },
   "posts": [
     {
@@ -941,7 +943,23 @@
       "scheduled_sgt": "2027-01-02 10:20:00+08:00",
       "post_url": "https://facebook.com/1623752217478541_122109846393590518",
       "source_url": "https://www.cricinfo.com/ci/content/story/1570036.html?ex_cid=OTC-RSS"
+    },
+    {
+      "channel": "football",
+      "page": "CTT Wire Football",
+      "date_sgt": "2027-01-02",
+      "scheduled_sgt": "2027-01-02 18:05:00+08:00",
+      "post_url": "https://facebook.com/1425856537287656_122110084551588505",
+      "source_url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss"
+    },
+    {
+      "channel": "cricket",
+      "page": "CTT Wire Cricket",
+      "date_sgt": "2027-01-02",
+      "scheduled_sgt": "2027-01-02 17:20:00+08:00",
+      "post_url": "https://facebook.com/1623752217478541_122110018977590518",
+      "source_url": "https://www.cricinfo.com/ci/content/story/1570054.html?ex_cid=OTC-RSS"
     }
   ],
-  "ad_counter": 101
+  "ad_counter": 103
 }
